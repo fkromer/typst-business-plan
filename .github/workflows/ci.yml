@@ -1,0 +1,136 @@
+# Single GitHub Actions workflow for this repository (RCI-0).
+# Stages consider the repositories referenced in RL-0/RL-1 (RCI-1, RCI-2);
+# changes to this file require explicit user confirmation (RCI-1).
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["*"]
+  pull_request:
+
+jobs:
+  format:
+    # Formatting via typstyle (RT-2) using typstyle-action (RCI-3).
+    name: Formatting (typstyle)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Typst formatting with typstyle
+        uses: typstyle-rs/typstyle-action@v1.0.1
+        with:
+          opts: --check
+          inputs: lib.typ template
+
+  validate-json:
+    name: JSON schema validation (jsonschema-cli)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Data validation via jsonschema-cli, the Rust CLI of the jsonschema
+      # crate (RT-3).
+      - name: Install jsonschema-cli (Rust CLI of the jsonschema crate)
+        run: cargo install jsonschema-cli
+
+      - name: Validate english example data (RC-3)
+        run: |
+          jsonschema --instance template/data_en.json \
+            template/business-plan-0.1.0.schema.json
+
+      - name: Validate german example data (RC-4)
+        run: |
+          jsonschema --instance template/data_de.json \
+            template/business-plan-0.1.0.schema.json
+
+  build:
+    name: Build and PDF validation
+    runs-on: ubuntu-latest
+    needs: [format, validate-json]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Typst
+        uses: typst-community/setup-typst@v5
+        with:
+          # Pinned typst version, matching typst.toml (RT-0).
+          typst-version: "0.15.1"
+
+      # PDF exports (RF-1) in version 2.0 (RF-2).
+      # Typst generates PDFs via pdf-writer (RT-1);
+      # a successful compile is the export-generation validation.
+      - name: Compile (PDF 2.0)
+        run: |
+          typst compile --root . --pdf-standard 2.0 template/main_en.typ template/main_en.pdf
+          typst compile --root . --pdf-standard 2.0 template/main_de.typ template/main_de.pdf
+
+      # PDF/A-3b + PDF/UA-1 (RF-3, RF-4). Note: PDF 2.0 is not compatible
+      # with PDF/A-3b / PDF/UA-1 (they require a 1.4–1.7 base), so both
+      # profiles are produced as separate exports.
+      - name: Compile (PDF/A-3b + PDF/UA-1)
+        run: |
+          typst compile --root . --pdf-standard a-3b,ua-1 template/main_en.typ template/main_en_ua.pdf
+          typst compile --root . --pdf-standard a-3b,ua-1 template/main_de.typ template/main_de_ua.pdf
+
+      - name: Validate generated PDFs
+        run: |
+          for lang in en de; do
+            test "$(head -c 8 template/main_${lang}.pdf)" = "%PDF-2.0" \
+              || { echo "::error::PDF 2.0 export (${lang}) is not PDF 2.0"; exit 1; }
+            head -c 8 template/main_${lang}_ua.pdf | grep -q "^%PDF-1.7" \
+              || { echo "::error::PDF/A-3b + PDF/UA-1 export (${lang}) has wrong base version"; exit 1; }
+            test -s "template/main_${lang}.pdf" && test -s "template/main_${lang}_ua.pdf"
+          done
+
+      # All profiles are available as workflow artifacts on every run.
+      - name: Upload PDF artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: business-plan-pdfs
+          path: |
+            template/main_en.pdf
+            template/main_de.pdf
+            template/main_en_ua.pdf
+            template/main_de_ua.pdf
+
+      # Tagged commits additionally get per-language artifacts (RCI-4, RCI-5).
+      - name: Upload english example PDF artifact (tagged)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v4
+        with:
+          name: business-plan-en-pdf
+          path: template/main_en.pdf
+
+      - name: Upload german example PDF artifact (tagged)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: actions/upload-artifact@v4
+        with:
+          name: business-plan-de-pdf
+          path: template/main_de.pdf
+
+  # Data-mapping validation of the generated PDFs against the example data
+  # files, using pdftotext (RT-5). Implemented by the agent skill
+  # .agents/skills/typst-template-spec-pdf-export-validation/.
+  validate-pdf:
+    name: PDF content validation (pdftotext, RT-5)
+    runs-on: ubuntu-latest
+    needs: [build]
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download generated PDF artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: business-plan-pdfs
+          path: template
+
+      - name: Install pdftotext (Poppler command line tool)
+        run: sudo apt-get update && sudo apt-get install -y poppler-utils
+
+      - name: Validate PDF content against example data (RT-5)
+        run: python3 .agents/skills/typst-template-spec-pdf-export-validation/scripts/validate_pdf.py

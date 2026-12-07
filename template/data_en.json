@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Business Plan",
+    "subtitle": "Grünwerk GmbH – Sustainable Office Supplies from the Region",
+    "author": ["Max Mustermann", "Erika Musterfrau"],
+    "date": "January 2026",
+    "locale": "en-IE"
+  },
+  "executive-summary": {
+    "text": "Grünwerk sells sustainable, regionally manufactured office supplies to small and medium-sized enterprises as well as public administrations. The founding team covers product development, sales and administration. Within three years, a profitable operation with eight employees is to be established.",
+    "key-figures": {
+      "Investment volume": 120000,
+      "Equity": 40000,
+      "Debt capital required": 80000,
+      "Break-even revenue (p. a.)": 210000,
+      "Founding start": "Q2 2026"
+    },
+    "chances": [
+      "Growing demand for climate-friendly office products, driven by procurement policies of public buyers.",
+      "High customer retention through subscription models for consumables.",
+      "Proximity to customers lowers shipping costs and the CO₂ footprint."
+    ],
+    "risks": [
+      "Price pressure from large online retailers.",
+      "Dependence on a few regional suppliers during the start-up phase.",
+      "Lengthy contract negotiations in public procurement."
+    ]
+  },
+  "motivation": {
+    "text": "With Grünwerk we want to demonstrate sustainable business in practice: high-quality office supplies, manufactured in the region, delivered without long transport routes. Our motivation is to build an economically viable company that treats ecological and social goals not as an afterthought but as its business model.",
+    "bullets": [
+      "Personal strengths: perseverance, industry knowledge, network in the skilled trades.",
+      "Both founders are willing to work full-time from the founding date.",
+      "Support from family and partners is ensured."
+    ]
+  },
+  "business-idea": {
+    "text": "Grünwerk develops and sells office supplies – staplers, note pads, folders and consumables – made from recycled and regional raw materials. The products are manufactured by partner workshops (including inclusive businesses) and delivered via consolidated shipments. The innovation lies in the combination model: product sustainability plus subscription delivery plus a take-back system for used items.",
+    "bullets": [
+      "Problem solved: office supplies are mostly disposable goods with a poor environmental footprint.",
+      "Customer benefit: same quality, documented better CO₂ footprint, procurement evidence for audits.",
+      "Differentiation: established providers sell sustainability as a single product line, not as a system."
+    ],
+    "table": {
+      "header": ["Product line", "Description", "Target price"],
+      "rows": [
+        ["RecycelLine", "Staplers, folders, note pads made from recycled paper", "from €2.50"],
+        ["Subscription service", "Monthly delivery of consumables", "from €39/month"],
+        ["Take-back system", "Collection and recycling of used items", "included"]
+      ]
+    }
+  },
+  "founders": {
+    "team": [
+      {
+        "name": "Max Mustermann",
+        "role": "Managing Director, Product and Procurement",
+        "background": "Diploma in Engineering (Mechanical Engineering), five years as product manager at an office supplies manufacturer.",
+        "qualifications": "Product development, supplier management, certifications (Blue Angel, FSC)."
+      },
+      {
+        "name": "Erika Musterfrau",
+        "role": "Managing Director, Sales and Finance",
+        "background": "Business graduate (M. Sc.), seven years of key account management in retail.",
+        "qualifications": "B2B sales experience, controlling, human resources planning."
+      }
+    ],
+    "commercial-skills": "Available (business administration degree, commercial professional experience, planned start-up consulting by the Chamber of Commerce).",
+    "industry-experience": "Twelve years of combined industry experience in product and sales roles."
+  },
+  "market": {
+    "text": "The target group comprises small and medium-sized enterprises (10–250 employees) as well as cities, municipalities and universities in the metropolitan region. Demand for office supplies is constant; the share of sustainably procured products is growing by double digits per year according to industry reports.",
+    "bullets": [
+      "Reach: direct acquisition, tender portals, trade fairs (Paperworld, municipal trade fair).",
+      "First customer contacts: three pilot customers (one municipality, two SMEs) committed.",
+      "Purchasing power: medium to high budget, procurement increasingly follows sustainability criteria.",
+      "Dependence on major customers is limited by a cap of 25 % revenue share per customer."
+    ]
+  },
+  "competition": {
+    "text": "The market is divided among large online retailers, specialist wholesalers and specialised sustainability providers. No competitor in the region combines manufacturing, subscription logistics and take-back.",
+    "table": {
+      "header": ["Competitor", "Strengths", "Weaknesses", "Our response"],
+      "rows": [
+        ["Online retailers", "Price, assortment", "no sustainability evidence", "documented environmental footprint"],
+        ["Specialist wholesalers", "customer relationships", "slow innovation", "product innovation, service"],
+        ["Sustainability providers", "image", "high prices, no take-back", "price difference < 10 %, take-back included"]
+      ]
+    },
+    "bullets": [
+      "Our competitive advantage: regional manufacturing network with inclusive workshops.",
+      "Sustainability of the advantage: contracts with workshops over five years, imitation requires building up logistics.",
+      "Expected industry return: 3–6 % return on sales in retail."
+    ]
+  },
+  "location": {
+    "text": "A commercial unit with warehouse in the Nuremberg/Fürth region is being considered as the location. Criteria are accessibility for consolidated deliveries, proximity to workshops and rent levels. The assessment follows the weighting method of the Chamber of Commerce checklist.",
+    "matrix": {
+      "options": ["Location A", "Location B", "Location C"],
+      "factors": [
+        { "factor": "Premises", "weight": 9, "ratings": [5, 4, 3] },
+        { "factor": "Rent level", "weight": 8, "ratings": [3, 4, 5] },
+        { "factor": "Transport connections", "weight": 8, "ratings": [5, 4, 3] },
+        { "factor": "Customer proximity", "weight": 7, "ratings": [4, 3, 4] },
+        { "factor": "Proximity to workshops", "weight": 7, "ratings": [5, 4, 2] },
+        { "factor": "Expansion options", "weight": 6, "ratings": [3, 5, 4] },
+        { "factor": "Availability of skilled workers", "weight": 5, "ratings": [4, 4, 3] }
+      ]
+    }
+  },
+  "marketing": {
+    "text": "In terms of pricing, we position ourselves up to 10 % above conventional products but below premium sustainability providers. Price reductions are planned only as volume discounts in the subscription model (5 % from a term of twelve months).",
+    "table": {
+      "header": ["Measure", "Description", "Budget p. a."],
+      "rows": [
+        ["Website and SEO", "Product configurator, sustainability calculator", "€6000"],
+        ["Direct acquisition", "By phone and in person, regional tours", "€12000 (personnel costs)"],
+        ["Trade fairs", "Paperworld, municipal trade fair", "€8000"],
+        ["Press and PR", "Trade articles, local media, awards", "€4000"]
+      ]
+    },
+    "bullets": [
+      "Sales channels: direct sales, tender portals, later specialist wholesale.",
+      "Additional services: free procurement assessment, ordering of staff on demand."
+    ]
+  },
+  "operations": {
+    "text": "The operational processes are divided into procurement, manufacturing at partner workshops, picking in the warehouse and delivery via consolidated tours. Quality assurance is carried out by sample inspections and agreed AQL standards.",
+    "bullets": [
+      "Resources: warehouse racks, picking stations, one van (leased).",
+      "Staff: two founders full-time; from year 2 one logistics employee, from year 3 inside and outside sales.",
+      "Payment methods: invoice, SEPA direct debit, credit card.",
+      "Further development: expansion of the product line with sustainable office electronics planned."
+    ]
+  },
+  "partners": {
+    "text": "We will start with three partner workshops (manufacturing), two paper suppliers and one logistics partner for the consolidated tours. Contacts exist; framework contracts are to be signed after founding.",
+    "bullets": [
+      "Inklusionswerkstatt Nord e. V. – manufacturing of paper products",
+      "Regionalpapier GmbH – raw material supplier for recycled paper",
+      "Kurierkooperative Fahrradkurier eG – delivery within the city area"
+    ]
+  },
+  "legal-form": {
+    "text": "The founding of a GmbH (limited liability company) with share capital of €25,000 is intended. This legal form limits the liability risk, increases credibility with public buyers and enables later investments. Alternatively, the UG (entrepreneurial company with limited liability) was considered and rejected in favour of the GmbH due to its higher level of trust."
+  },
+  "outlook": {
+    "text": "The goal is a viable full-time self-employment for both founders from the second financial year onwards.",
+    "bullets": [
+      "Year 1: market entry, three pilot customers, revenue €180,000.",
+      "Year 2: profitability, building up the subscription base, revenue €320,000.",
+      "Year 3: expansion of product line and region, revenue €520,000, six to eight employees.",
+      "Long term: licensing of the concept to imitators in other regions."
+    ]
+  },
+  "financing": {
+    "text": "The investment volume of €120,000 consists of fixed assets, current assets and operating resources. The equity ratio of around 33 % is above the 15 % required by banks.",
+    "capital-requirements": {
+      "Fixed assets": {
+        "Furnishing, office equipment": 12000,
+        "Warehouse technology": 15000,
+        "Company vehicles (van)": 30000,
+        "Machines and equipment": 8000,
+        "Patents, licences, trademarks": 5000
+      },
+      "Current assets": {
+        "Goods and material inventory": 20000,
+        "Cash balance": 1000
+      },
+      "Operating resources": {
+        "Liquidity reserve (from liquidity planning)": 20000
+      },
+      "Founding costs": {
+        "Consulting": 3000,
+        "Business registration, permits": 500,
+        "Commercial register and notary": 1500,
+        "Market launch costs": 5000
+      }
+    },
+    "financing-plan": {
+      "equity": {
+        "Cash assets": 30000,
+        "Contributions in kind (capitalisable)": 10000
+      },
+      "debt": {
+        "ERP start-up loan – Startgeld": 60000,
+        "Working capital loan": 20000
+      }
+    },
+    "funding": {
+      "bullets": [
+        "KfW ERP start-up loan Startgeld (liability exemption 80 %).",
+        "Founding grant from the Federal Employment Agency for both founders.",
+        "Regional programme of the investment bank for ecological start-ups (grant of 10 % of investments, applied for)."
+      ]
+    }
+  },
+  "profitability": {
+    "text": "The earnings forecast is calculated conservatively: revenue increases only occur from the second year onwards, and personnel costs include employer contributions. Best-case figures are shown; the worst-case variant is about 20 % lower.",
+    "planned-table": {
+      "years": ["2026", "2027", "2028"],
+      "rows": [
+        ["Revenue", 180000, 320000, 520000],
+        ["- Cost of goods sold", 72000, 125000, 200000],
+        ["= Gross profit I", 108000, 195000, 320000],
+        ["- Personnel costs", 48000, 78000, 130000],
+        ["- Managing director salaries", 48000, 72000, 96000],
+        ["= Gross profit II", 12000, 45000, 94000],
+        ["- Rent and energy", 18000, 19000, 22000],
+        ["- Advertising", 30000, 26000, 30000],
+        ["- Vehicle costs", 9000, 9000, 12000],
+        ["- Insurance, consulting, office", 12000, 13000, 15000],
+        ["- Interest", 2800, 2200, 1500],
+        ["= Cash flow", -59800, -5200, 33500],
+        ["- Depreciation", 14000, 14000, 16000],
+        ["= Net profit", -73800, -19200, 17500]
+      ]
+    },
+    "break-even": {
+      "fixed-costs": 85000,
+      "price-per-unit": 45,
+      "variable-cost-per-unit": 30,
+      "note": "Calculated on the basis of the subscription item (average price €45 per monthly unit, variable costs €30)."
+    }
+  },
+  "liquidity-plan": {
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "opening-balance": 30000,
+    "einnahmen": [
+      { "label": "Revenue", "values": [4000, 6000, 9000, 11000, 12000, 13000, 14000, 14000, 15000, 16000, 17000, 19000] },
+      { "label": "Loans", "values": [60000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Private contribution", "values": [30000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Grants", "values": [0, 0, 6000, 0, 0, 0, 0, 0, 0, 0, 0, 0] }
+    ],
+    "ausgaben": [
+      { "label": "Investments", "values": [65000, 25000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Materials/Goods", "values": [2000, 3000, 4000, 5000, 5000, 5500, 6000, 6000, 6500, 7000, 7000, 8000] },
+      { "label": "Wages and salaries", "values": [8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000] },
+      { "label": "Rent", "values": [1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500] },
+      { "label": "Advertising", "values": [2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500] },
+      { "label": "Other expenses", "values": [1500, 1500, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2500] },
+      { "label": "Owner drawings", "values": [4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000] },
+      { "label": "Loan repayment and interest", "values": [600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600] }
+    ]
+  },
+  "private-costs": {
+    "years": ["2026", "2027", "2028"],
+    "rows": [
+      ["Health and long-term care insurance", 9600, 10200, 10800],
+      ["Retirement provision", 4800, 4800, 6000],
+      ["Private rent", 18000, 18000, 18000],
+      ["Cost of living", 24000, 24000, 26000],
+      ["Repayment of business loans (private)", 0, 0, 0]
+    ]
+  },
+  "appendix": {
+    "bullets": [
+      "Curricula vitae of the founders",
+      "Quotes for furnishing, warehouse technology and vehicle",
+      "Framework agreement with Inklusionswerkstatt Nord e. V. (draft)",
+      "Evidence of equity (bank statements)",
+      "Cost estimate for commercial premises Location A",
+      "Commitment of the pilot customers (e-mail correspondence)"
+    ]
+  }
+}

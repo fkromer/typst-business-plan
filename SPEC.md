@@ -4,6 +4,7 @@ This specification is the single source of truth for the development and
 maintenance of this `typst` template and defines:
 
 - structure,
+- data model,
 - content,
 - layout,
 - features.
@@ -12,6 +13,8 @@ In addition this specification defines features related:
 
 - tooling and
 - Continuous Integration (CI).
+
+An example showcases the templates capabilities.
 
 ## Requirements
 
@@ -24,16 +27,46 @@ usually helps in improving the quality of generated results.
 
 ### Structure
 
-- RS-0: Structure proposed by
+- RS-0: The document structure proposed by
   [wir-gruenden-in-deutschland.de](https://www.wir-gruenden-in-deutschland.de/en/planning-your-business/the-business-plan)
   MUST be considered.
-- RS-1: Structure proposed by
+- RS-1: The document structure proposed by
   [ihk.de](https://www.ihk.de/blueprint/servlet/resource/blob/1278838/8cf6919421bff5ddcf136c6b0e929bca/businessplan-checklisten-beschreibbar--data.pdf)
   MUST be considered.
 - RS-2: The structure of proposals referenced in RS-0 and RS-1 MUST be analyzed.
-  The structures MUST be merged, the user MUST be notify about potential
+  The structures MUST be merged, the user MUST be notified about potential
   structural conflicts and the user MUST be asked for confirmation
   before applying any structure related code changes.
+
+### Data model
+
+- RD-0: The data injected into the template MUST be defined in a JSON schema
+  `template/business-plan-0.1.0.schema.json`. This specification is defined by
+  a human. The JSON schema MUST NOT be changed automatically without explicit
+  human user confirmation.
+- RD-1: The data schema MUST consider and MUST be consistent with the document structure.
+  Relates to RS-2.
+- RD-2: The JSON schema MUST comply with
+  [JSON schema version 2020-12](https://json-schema.org/draft/2020-12).
+- RD-3: The JSON schema MUST comply with rules defined in the
+  [International Data Spaces Association (IDSA) Rulebook](https://github.com/International-Data-Spaces-Association/IDSA-Rulebook).
+- RD-4: The JSON schema MUST comply with the certification requirements of the
+  [International Data Spaces (IDS) Certification](https://github.com/International-Data-Spaces-Association/IDS-Certification).
+- RD-5: The data schema MUST support localization via a `locale` property in
+  `meta` (relates to RI-0). The `locale` property MUST be constrained to an
+  enumeration of locale tags in
+  [BCP-47](https://www.rfc-editor.org/info/bcp47) `language-REGION` format,
+  where the region corresponds to a European country. Great Britain
+  (`en-GB`) and Switzerland (`de-CH`, `fr-CH`, `it-CH`) MUST be part of the
+  enumeration.
+- RD-6: In addition to the European locales of RD-5, `en-US` MUST be
+  considered for translation purposes as well, although its region is not a
+  European country. It MAY be part of the locale enumeration; if it is
+  included, it MUST be treated like any other locale of the enumeration
+  (relates to RI-1 and RI-2).
+- RD-7: The locale enumeration defined in RD-5 MUST be defined in the JSON
+  schema (relates to RD-0). Any change to the enumeration MUST be confirmed
+  by the user before it is applied to the JSON schema.
 
 ### Content
 
@@ -41,6 +74,14 @@ usually helps in improving the quality of generated results.
   [JSON based data loading](https://typst.app/docs/reference/data-loading/json/)
   for template sections proposed (relates to RS-2) and where it makes sense to
   do so (e.g. related to duplicate data when creating several business plans).
+- RC-1: The JSON based data loading MUST use the JSON schema defined in
+  RD-0.
+- RC-2: The JSON based data loading MUST support the JSON schema version defined
+  in RD-2.
+- RC-3: The English example data file `template/data_en.json` MUST be compliant
+  with the JSON schema defined in `template/business-plan-0.1.0.schema.json`.
+- RC-4: The German example data file `template/data_de.json` MUST be compliant
+  with the JSON schema defined in `template/business-plan-0.1.0.schema.json`.
 
 ### Layout
 
@@ -50,7 +91,7 @@ usually helps in improving the quality of generated results.
   [typst universe (kind=templates, category=office+cv+thesis+report+book+layout)](https://typst.app/universe/search/?kind=templates&category=office+cv+thesis+report+book+layout)
   SHOULD be considered.
 - RL-2: The layouts of references related to RS-0 and RS-1 MUST be analyzed.
-  The layout MUST be merged, the user MUST be notify about potential
+  The layout MUST be merged, the user MUST be notified about potential
   layout conflicts and the user MUST be asked for confirmation
   before applying any layout related code changes.
 
@@ -62,7 +103,7 @@ usually helps in improving the quality of generated results.
   [PDF exports](https://typst.app/docs/reference/pdf/#command-line)
   (via the Command Line and the Web App).
 - RF-2: The template MUST support PDF version 2.0.
-  This requirement extends RF-2.
+  This requirement extends RF-1.
 - RF-3: The template MUST support
   [PDF/UA](https://typst.app/docs/reference/pdf/#pdf-ua).
   This requirement extends RF-1.
@@ -70,21 +111,83 @@ usually helps in improving the quality of generated results.
   [PDF/A](https://typst.app/docs/reference/pdf/#pdf-a).
   This requirement extends RF-1.
 
+### Internationalization (i18n)
+
+The requirements of this section concern the template rendering and its
+integration with the locale data defined in the data model (RD-5 to RD-7).
+
+- RI-0: The template MUST support internationalization (i18n) of all
+  built-in, human-readable template strings. This includes section titles
+  (e.g. "Motivation und Persönlichkeit"), sub-headings, table headers,
+  calculated labels (e.g. "Summe", "Gesamtbedarf", "Break-even-Menge") and
+  document furniture (e.g. the table of contents title). The locale used for
+  this purpose MUST be selectable per data file via the `meta.locale`
+  property defined in RD-5.
+- RI-1: Section titles MUST NOT be hardcoded in the template code. They MUST
+  be resolved from a per-locale title dictionary that is selected by the
+  locale enumeration defined in RD-5. Built-in strings MUST NOT be taken from
+  the user data files; the user data files remain free of translated template
+  strings.
+- RI-2: The selected locale MUST also drive Typst's `text.lang` and
+  `text.region` settings as well as locale-aware formatting of numbers,
+  currencies and dates (e.g. German `1.234,56 €` vs. British `£1,234.56`).
+- RI-3: `de-DE` MUST be the default locale. When `meta.locale` is absent, the
+  template MUST behave exactly as before this i18n extension (backward
+  compatibility with the existing example data files).
+
+## Example
+
+- RE-0: An English example data file `template/data_en.json` MUST be generated
+  consistent with RC-3.
+- RE-1: A German example data file `template/data_de.json` MUST be generated
+  consistent with RC-4 and consistent with the English baseline RE-0.
+- RE-2: A pdf export for the English example data file MUST be generated as
+  `template/main_en.pdf`.
+- RE-3: A pdf export for the German example data file MUST be generated as
+  `template/main_de.pdf`.
+
 ## Tooling
 
-- RT-0: [pdf-writer](https://github.com/typst/pdf-writer) MUST be used for the
-  validation of export generation in PDF format.
-- RT-1: [typstyle](https://github.com/typstyle-rs/typstyle) MUST be used for formatting.
+- RT-0: The template MUST be compatible with typst version `0.15.1`.
+- RT-1: [pdf-writer](https://github.com/typst/pdf-writer) MUST be used for the
+  generation of export files in PDF format.
+- RT-2: [typstyle](https://github.com/typstyle-rs/typstyle) MUST be used for formatting.
+- RT-3: [jsonschema-cli](https://github.com/Stranger6667/jsonschema-rs)
+  (Rust CLI of the `jsonschema` crate) MUST be used for the validation of the
+  JSON data files (see RC-3 and RC-4) against the JSON schema defined in
+  `template/business-plan-0.1.0.schema.json`.
+- RT-4: The consistency of this specification MUST be validated using a LLM.
+  In case of inconsistencies the user must be notified and confirm the
+  resolution of inconsistencies.
+- RT-5: [pdftotext](https://poppler.freedesktop.org/) (Poppler command line
+  tool, e.g. from the `poppler-utils` package) MUST be used to verify the
+  data mapping between example data files (defined in RE-0 and RE-1) and the
+  corresponding, generated PDF output files (defined in RE-2 and RE-3).
+- RT-6: Traceability between this specification and the implementing
+  artifacts MUST be maintained in a traceability matrix `TRACEABILITY.md` at
+  the repository root. Each requirement defined in this specification MUST be
+  either referenced by its implementing artifact (via an annotation
+  containing the requirement ID) or classified in `TRACEABILITY.md` as a
+  process requirement (satisfied by workflow or analysis, not by code) or as
+  verified by tooling or CI. Requirement IDs referenced in artifacts but not
+  defined in this specification MUST be treated as errors. The agent skill
+  `.agents/skills/typst-template-spec-traceability/` MUST be used for the automated parts
+  of this check.
 
 ## Continuous Integration (CI)
 
-- RCI-0: 1 [GitHub Action Workflow](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
+- RCI-0: A [GitHub Actions workflow](https://docs.github.com/en/actions/concepts/workflows-and-actions/workflows)
   MUST be created and exist.
-- RCI-1: The Workflow MUST consider stages from repositories referenced in RL-0
-  and RL-1.
-- RCI-2: The workflows of references related to RS-0 and RS-1 MUST be analyzed.
-  The workflows MUST be merged, the user MUST be notify about potential
+- RCI-1: The Workflow MUST consider GitHub Workflow stages from repositories
+  referenced in RL-0 and RL-1. The code in `.github/workflows/` MUST NOT be
+  changed without explicit user confirmation.
+- RCI-2: The workflows of references related to RL-0 and RL-1 MUST be analyzed.
+  The workflows MUST be merged, the user MUST be notified about potential
   workflow conflicts and the user MUST be asked for confirmation
   before applying any code changes to the workflow related code.
 - RCI-3: The GitHub Action
   [typstyle-action](https://github.com/typstyle-rs/typstyle-action) MUST be used.
+- RCI-4: The English example pdf (related to RE-2) MUST be uploaded as artifact
+  if a commit is tagged.
+- RCI-5: The German example pdf (related to RE-3) MUST be uploaded as artifact
+  if a commit is tagged.

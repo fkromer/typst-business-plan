@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "title": "Businessplan",
+    "subtitle": "Grünwerk GmbH – Nachhaltige Büroartikel aus der Region",
+    "author": ["Max Mustermann", "Erika Musterfrau"],
+    "date": "Januar 2026",
+    "locale": "de-DE"
+  },
+  "executive-summary": {
+    "text": "Grünwerk vertreibt nachhaltige, regional gefertigte Büroartikel an kleine und mittlere Unternehmen sowie öffentliche Verwaltungen. Das Gründungsteam deckt Produktentwicklung, Vertrieb und Verwaltung ab. Innerhalb von drei Jahren soll ein profitabler Betrieb mit acht Mitarbeitenden aufgebaut werden.",
+    "key-figures": {
+      "Investitionsvolumen": 120000,
+      "Eigenmittel": 40000,
+      "Fremdkapitalbedarf": 80000,
+      "Break-even-Umsatz (p. a.)": 210000,
+      "Start der Gründung": "Q2 2026"
+    },
+    "chances": [
+      "Wachsende Nachfrage nach klimafreundlichen Büroprodukten, getrieben durch Beschaffungsrichtlinien öffentlicher Auftraggeber.",
+      "Hohe Kundenbindung durch Abo-Modelle für Verbrauchsmaterialien.",
+      "Regionale Nähe zu Kundinnen und Kunden senkt Versandkosten und CO₂-Bilanz."
+    ],
+    "risks": [
+      "Preisdruck durch große Online-Händler.",
+      "Abhängigkeit von wenigen regionalen Zulieferern in der Anlaufphase.",
+      "Längere Vertragsanbahnungen im öffentlichen Beschaffungswesen."
+    ]
+  },
+  "motivation": {
+    "text": "Wir möchten mit Grünwerk nachhaltiges Wirtschaften in der Praxis zeigen: hochwertige Büroartikel, hergestellt in der Region, geliefert ohne lange Transportwege. Unsere Motivation ist es, ein ökonomisch tragfähiges Unternehmen aufzubauen, das ökologische und soziale Ziele nicht als Beiwerk, sondern als Geschäftsmodell versteht.",
+    "bullets": [
+      "Persönliche Stärken: Ausdauer, Branchenwissen, Netzwerk im Handwerk.",
+      "Bereitschaft zu Vollzeitengagement beider Gründenden ab Gründungszeitpunkt.",
+      "Unterstützung durch Familie und Partnerin/Partner sichergestellt."
+    ]
+  },
+  "business-idea": {
+    "text": "Grünwerk entwickelt und vertreibt Büroartikel – Hefter, Blöcke, Mappen und Verbrauchsmaterial – aus recycelten und regionalen Rohstoffen. Die Produkte werden von Partnerwerkstätten (u. a. Inklusionsbetriebe) gefertigt und per Sammellieferung ausgeliefert. Die Innovation liegt im Kombinationsmodell: Produktnachhaltigkeit plus Abo-Lieferung plus Rücknahmesystem für gebrauchte Artikel.",
+    "bullets": [
+      "Problemlösung: Bürobedarf ist überwiegend Wegwerfware mit schlechter Ökbilanz.",
+      "Kundennutzen: gleiche Qualität, dokumentiert bessere CO₂-Bilanz, Beschaffungsnachweis für Auditierungen.",
+      "Abgrenzung: etablierte Anbieter verkaufen Nachhaltigkeit als Einzellinie, nicht als System."
+    ],
+    "table": {
+      "header": ["Produktlinie", "Beschreibung", "Zielpreis"],
+      "rows": [
+        ["RecycelLinie", "Hefter, Mappen, Blöcke aus Altpapier", "ab 2,50 €"],
+        ["Abo-Service", "Monatliche Verbrauchsmaterial-Lieferung", "ab 39 €/Monat"],
+        ["Rücknahmesystem", "Abholung und Recyceln gebrauchter Artikel", "inklusive"]
+      ]
+    }
+  },
+  "founders": {
+    "team": [
+      {
+        "name": "Max Mustermann",
+        "role": "Geschäftsführung, Produkt und Einkauf",
+        "background": "Diplom-Ingenieur (Maschinenbau), fünf Jahre Produktleitung bei einem Büromittelhersteller.",
+        "qualifications": "Produktentwicklung, Zulieferermanagement, Zertifizierungen (Blauer Engel, FSC)."
+      },
+      {
+        "name": "Erika Musterfrau",
+        "role": "Geschäftsführung, Vertrieb und Finanzen",
+        "background": "Betriebswirtin (M. Sc.), sieben Jahre Key-Account-Management im Handel.",
+        "qualifications": "Vertriebserfahrung B2B, Controlling, Personalplanung."
+      }
+    ],
+    "commercial-skills": "Vorhanden (Betriebswirtschaftsstudium, kaufmännische Berufserfahrung, geplante Gründungsberatung der IHK).",
+    "industry-experience": "Zwölf Jahre Branchenerfahrung in Produkt- und Vertriebsrollen gemeinsam."
+  },
+  "market": {
+    "text": "Zielgruppe sind kleinere und mittlere Unternehmen (10–250 Beschäftigte) sowie Städte, Gemeinden und Hochschulen in der Metropolregion. Der Bedarf an Büroartikeln ist konstant; der Anteil nachhaltig beschaffter Produkte wächst laut Branchenberichten zweistellig pro Jahr.",
+    "bullets": [
+      "Erreichbarkeit: Direktakquise, Ausschreibungsportale, Messen (Paperworld, Kommunalmesse).",
+      "Erste Kundenkontakte: drei Pilotkunden (eine Kommune, zwei KMU) zugesagt.",
+      "Kaufkraft: mittleres bis hohes Budget, Beschaffung erfolgt zunehmend nach Nachhaltigkeitskriterien.",
+      "Abhängigkeit von Großkunden wird durch Obergrenze von 25 % Umsatzanteil pro Kunde begrenzt."
+    ]
+  },
+  "competition": {
+    "text": "Der Markt teilt sich in große Online-Versender, Fachgroßhandel und spezialisierte Nachhaltigkeitsanbieter. Kein Wettbewerber in der Region kombiniert Fertigung, Abo-Logistik und Rücknahme.",
+    "table": {
+      "header": ["Wettbewerber", "Stärken", "Schwächen", "Unsere Antwort"],
+      "rows": [
+        ["Online-Versender", "Preis, Sortiment", "keine Nachhaltigkeitsnachweise", "dokumentierte Ökbilanz"],
+        ["Fachgroßhandel", "Kundenbeziehungen", "langsame Innovation", "Produktinnovation, Service"],
+        ["Nachhaltigkeitsanbieter", "Image", "hohe Preise, keine Rücknahme", "Preisdifferenz < 10 %, Rücknahme inklusive"]
+      ]
+    },
+    "bullets": [
+      "Unser Wettbewerbsvorteil: regionales Fertigungsnetz mit Inklusionswerkstätten.",
+      "Nachhaltigkeit des Vorteils: Verträge mit Werkstätten über fünf Jahre, Nachahmung erfordert Logistikaufbau.",
+      "Erwartete Rendite der Branche: 3–6 % Umsatzrendite im Fachhandel."
+    ]
+  },
+  "location": {
+    "text": "Als Standort wird eine Gewerberaumeinheit mit Lager in der Region Nürnberg/Fürth geprüft. Kriterien sind Erreichbarkeit für Sammellieferungen, Nähe zu Werkstätten und Mietniveau. Die Bewertung erfolgt nach der Gewichtungsmethode der IHK-Checkliste.",
+    "matrix": {
+      "options": ["Standort A", "Standort B", "Standort C"],
+      "factors": [
+        { "factor": "Räumlichkeiten", "weight": 9, "ratings": [5, 4, 3] },
+        { "factor": "Miethöhe", "weight": 8, "ratings": [3, 4, 5] },
+        { "factor": "Verkehrsanbindung", "weight": 8, "ratings": [5, 4, 3] },
+        { "factor": "Kundennähe", "weight": 7, "ratings": [4, 3, 4] },
+        { "factor": "Nähe zu Werkstätten", "weight": 7, "ratings": [5, 4, 2] },
+        { "factor": "Erweiterungsmöglichkeiten", "weight": 6, "ratings": [3, 5, 4] },
+        { "factor": "Fachkräfteverfügbarkeit", "weight": 5, "ratings": [4, 4, 3] }
+      ]
+    }
+  },
+  "marketing": {
+    "text": "Preislich positionieren wir uns bis zu 10 % über konventionellen Produkten, aber unter Premium-Nachhaltigkeitsanbietern. Preisnachlässe sind nur als Mengenrabatte im Abo-Modell geplant (5 % ab zwölf Monaten Laufzeit).",
+    "table": {
+      "header": ["Maßnahme", "Beschreibung", "Budget p. a."],
+      "rows": [
+        ["Website und SEO", "Produktkonfigurator, Nachhaltigkeitsrechner", "6000 €"],
+        ["Direktakquise", "Telefonisch und persönlich, regionale Touren", "12000 € (Personalkosten)"],
+        ["Messen", "Paperworld, Kommunalmesse", "8000 €"],
+        ["Presse und PR", "Fachartikel, lokale Medien, Awards", "4000 €"]
+      ]
+    },
+    "bullets": [
+      "Vertriebskanäle: Direktvertrieb, Ausschreibungsportale, später Fachgroßhandel.",
+      "Zusatzleistungen: kostenloses Beschaffungsgutachten, Mitarbeiterbestellung auf Abruf."
+    ]
+  },
+  "operations": {
+    "text": "Die Betriebsabläufe gliedern sich in Beschaffung, Fertigung bei Partnerwerkstätten, Kommissionierung im Lager und Auslieferung per Sammeltour. Qualitätsicherung erfolgt über Stichprobenprüfungen und vereinbarte AQL-Standards.",
+    "bullets": [
+      "Ressourcen: Lagerregale, Kommissionierplätze, ein Transporter (geleast).",
+      "Personal: zwei Gründende in Vollzeit; ab Jahr 2 eine Logistikkraft, ab Jahr 3 Innen- und Außendienst.",
+      "Zahlungsmittel: Rechnung, SEPA-Lastschrift, Kreditkarte.",
+      "Weiterentwicklung: Erweiterung der Produktlinie um nachhaltige Büroelektronik geplant."
+    ]
+  },
+  "partners": {
+    "text": "Gestartet wird mit drei Partnerwerkstätten (Fertigung), zwei Papierlieferanten und einem Logistikpartner für die Sammeltouren. Kontakte bestehen; Rahmenverträge sind nach Gründung zu unterzeichnen.",
+    "bullets": [
+      "Inklusionswerkstatt Nord e. V. – Fertigung Papierprodukte",
+      "Regionalpapier GmbH – Rohstofflieferant Altpapier",
+      "Kurierkooperative Fahrradkurier eG – Zustellung im Stadtgebiet"
+    ]
+  },
+  "legal-form": {
+    "text": "Angestrebt wird die Gründung einer GmbH mit einem Stammkapital von 25.000 €. Die Rechtsform begrenzt das Haftungsrisiko, erhöht die Glaubwürdigkeit gegenüber öffentlichen Auftraggebern und ermöglicht spätere Beteiligungen. Alternativ wurde die UG (haftungsbeschränkt) geprüft und wegen des höheren Vertrauens der GmbH vorgezogen."
+  },
+  "outlook": {
+    "text": "Ziel ist eine tragfähige Vollexistenz beider Gründenden ab dem zweiten Geschäftsjahr.",
+    "bullets": [
+      "Jahr 1: Markteintritt, drei Pilotkunden, Umsatz 180.000 €.",
+      "Jahr 2: Profitabilität, Aufbau Abo-Bestand, Umsatz 320.000 €.",
+      "Jahr 3: Erweiterung Produktlinie und Region, Umsatz 520.000 €, sechs bis acht Beschäftigte.",
+      "Langfristig: Lizenzierung des Konzepts an Nachahmer in anderen Regionen."
+    ]
+  },
+  "financing": {
+    "text": "Das Investitionsvolumen von 120.000 € setzt sich aus Anlagevermögen, Umlaufvermögen und Betriebsmitteln zusammen. Die Eigenmittelquote von rund 33 % liegt über den von Banken geforderten 15 %.",
+    "capital-requirements": {
+      "Anlagevermögen": {
+        "Einrichtung, Büroausstattung": 12000,
+        "Lagertechnik": 15000,
+        "Firmenfahrzeuge (Transporter)": 30000,
+        "Maschinen und Geräte": 8000,
+        "Patente, Lizenzen, Marken": 5000
+      },
+      "Umlaufvermögen": {
+        "Waren- und Materiallager": 20000,
+        "Kassenbestand": 1000
+      },
+      "Betriebsmittel": {
+        "Liquiditätsreserve (aus Liquiditätsplanung)": 20000
+      },
+      "Gründungskosten": {
+        "Beratungen": 3000,
+        "Gewerbeanmeldung, Genehmigungen": 500,
+        "Handelsregister und Notar": 1500,
+        "Markteinführungskosten": 5000
+      }
+    },
+    "financing-plan": {
+      "equity": {
+        "Barvermögen": 30000,
+        "Sacheinlagen (aktivierungsfähig)": 10000
+      },
+      "debt": {
+        "ERP-Gründerkredit – Startgeld": 60000,
+        "Betriebsmittelkredit": 20000
+      }
+    },
+    "funding": {
+      "bullets": [
+        "KfW ERP-Gründerkredit Startgeld (Haftungsfreistellung 80 %).",
+        "Gründungszuschuss der Agentur für Arbeit für beide Gründenden.",
+        "Regionalprogramm der Investitionsbank für ökologische Gründungen (Zuschuss 10 % der Investitionen, beantragt)."
+      ]
+    }
+  },
+  "profitability": {
+    "text": "Die Ertragsvorschau ist konservativ kalkuliert: Umsatzsteigerungen entstehen erst ab dem zweiten Jahr, die Personalkosten enthalten Arbeitgeberanteile. Dargestellt werden Best-Case-Werte; die Worst-Case-Variante liegt ca. 20 % darunter.",
+    "planned-table": {
+      "years": ["2026", "2027", "2028"],
+      "rows": [
+        ["Umsatzerlöse", 180000, 320000, 520000],
+        ["- Wareneinsatz", 72000, 125000, 200000],
+        ["= Rohgewinn I", 108000, 195000, 320000],
+        ["- Personalkosten", 48000, 78000, 130000],
+        ["- Geschäftsführergehälter", 48000, 72000, 96000],
+        ["= Rohgewinn II", 12000, 45000, 94000],
+        ["- Miete und Energie", 18000, 19000, 22000],
+        ["- Werbung", 30000, 26000, 30000],
+        ["- Fahrzeugkosten", 9000, 9000, 12000],
+        ["- Versicherung, Beratung, Büro", 12000, 13000, 15000],
+        ["- Zinsen", 2800, 2200, 1500],
+        ["= Cashflow", -59800, -5200, 33500],
+        ["- Abschreibungen", 14000, 14000, 16000],
+        ["= Reingewinn", -73800, -19200, 17500]
+      ]
+    },
+    "break-even": {
+      "fixed-costs": 85000,
+      "price-per-unit": 45,
+      "variable-cost-per-unit": 30,
+      "note": "Berechnet auf Basis des Abo-Artikels (Durchschnittspreis 45 € je Monatseinheit, variable Kosten 30 €)."
+    }
+  },
+  "liquidity-plan": {
+    "months": ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"],
+    "opening-balance": 30000,
+    "einnahmen": [
+      { "label": "Umsatzerlöse", "values": [4000, 6000, 9000, 11000, 12000, 13000, 14000, 14000, 15000, 16000, 17000, 19000] },
+      { "label": "Darlehen", "values": [60000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Privateinlage", "values": [30000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Zuschüsse", "values": [0, 0, 6000, 0, 0, 0, 0, 0, 0, 0, 0, 0] }
+    ],
+    "ausgaben": [
+      { "label": "Investitionen", "values": [65000, 25000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Material/Waren", "values": [2000, 3000, 4000, 5000, 5000, 5500, 6000, 6000, 6500, 7000, 7000, 8000] },
+      { "label": "Löhne und Gehälter", "values": [8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000, 8000] },
+      { "label": "Miete", "values": [1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500] },
+      { "label": "Werbung", "values": [2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500, 2500] },
+      { "label": "Sonstige Ausgaben", "values": [1500, 1500, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2000, 2500] },
+      { "label": "Privatentnahmen", "values": [4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000, 4000] },
+      { "label": "Darlehenstilgung und Zinsen", "values": [600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600, 600] }
+    ]
+  },
+  "private-costs": {
+    "years": ["2026", "2027", "2028"],
+    "rows": [
+      ["Kranken- und Pflegeversicherung", 9600, 10200, 10800],
+      ["Altersvorsorge", 4800, 4800, 6000],
+      ["Private Miete", 18000, 18000, 18000],
+      ["Lebensunterhalt", 24000, 24000, 26000],
+      ["Tilgung betrieblicher Darlehen (privat)", 0, 0, 0]
+    ]
+  },
+  "appendix": {
+    "bullets": [
+      "Lebensläufe der Gründenden",
+      "Angebote für Einrichtung, Lagertechnik und Fahrzeug",
+      "Rahmenvereinbarung mit Inklusionswerkstatt Nord e. V. (Entwurf)",
+      "Nachweis Eigenmittel (Kontoauszüge)",
+      "Kostenvoranschlag Gewerberäume Standort A",
+      "Zusage der Pilotkunden (E-Mail-Korrespondenz)"
+    ]
+  }
+}

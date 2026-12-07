@@ -1,0 +1,13 @@
+[package]
+name = "business-plan"
+version = "0.1.0"
+# Typst compiler compatibility (SPEC.md RT-0).
+compiler = "0.15.1"
+entrypoint = "lib.typ"
+description = "A business plan template for German initiators. JSON-based data loading, PDF 2.0 / PDF-A / PDF-UA export support."
+authors = ["Florian Kromer"]
+license = "MIT"
+repository = "https://github.com/kromer/typst-business-plan"
+keywords = ["business plan", "businessplan", "business", "startup", "gruenden", "german"]
+categories = ["office", "report"]
+exclude = ["README.md", "LICENSE", "SPEC.md", "AGENTS.md", ".github"]
