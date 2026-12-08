@@ -22,7 +22,10 @@ jobs:
         uses: typstyle-rs/typstyle-action@v1.0.1
         with:
           opts: --check
-          inputs: lib.typ template
+          # The action's entrypoint runs: find "$INPUT_INPUTS" -name '*.typ'
+          # so this MUST be a single path. The default '.' covers all
+          # .typ files (lib.typ and template/*.typ) recursively.
+          inputs: .
 
   validate-json:
     name: JSON schema validation (jsonschema-cli)
