@@ -45,8 +45,8 @@ relevant implementation. Line numbers may shift as code evolves.
 | RC-0 | JSON-based data loading | [lib.typ#L3](lib.typ#L3), [template/main_en.typ#L8](template/main_en.typ#L8), [template/main_de.typ#L8](template/main_de.typ#L8) | ✅ covered | `json()` loading annotated with RC-0, RC-1, RC-2 |
 | RC-1 | Loading uses schema of RD-0 | [template/business-plan-0.1.0.schema.json](template/business-plan-0.1.0.schema.json) | ✅ covered | Schema is referenced by CI validation |
 | RC-2 | Supports JSON Schema 2020-12 (RD-2) | [template/business-plan-0.1.0.schema.json#L2](template/business-plan-0.1.0.schema.json#L2) | ✅ covered | Same as RD-2 |
-| RC-3 | `data_en.json` schema-compliant | [.github/workflows/ci.yml#L39](.github/workflows/ci.yml#L39), [template/data_en.json](template/data_en.json) | ✅ covered | "Validate english example data (RC-3)" job step |
-| RC-4 | `data_de.json` schema-compliant | [.github/workflows/ci.yml#L44](.github/workflows/ci.yml#L44), [template/data_de.json](template/data_de.json) | ✅ covered | "Validate german example data (RC-4)" job step |
+| RC-3 | `data_en.json` schema-compliant | [.github/workflows/ci.yml#L47](.github/workflows/ci.yml#L47), [template/data_en.json](template/data_en.json) | ✅ covered | "Validate english example data (RC-3)" job step |
+| RC-4 | `data_de.json` schema-compliant | [.github/workflows/ci.yml#L52](.github/workflows/ci.yml#L52), [template/data_de.json](template/data_de.json) | ✅ covered | "Validate german example data (RC-4)" job step |
 
 ## Layout (RL)
 
@@ -61,10 +61,10 @@ relevant implementation. Line numbers may shift as code evolves.
 | ID | Requirement (summary) | Artifact(s) | Status | Notes |
 |------|----------------------|-------------|--------|-------|
 | RF-0 | Use typst/packages as reference | — | 🤝 process | Research reference |
-| RF-1 | PDF export support | [.github/workflows/ci.yml#L63](.github/workflows/ci.yml#L63) | ✅ covered | `typst compile` steps (PDF 2.0 and PDF/A+UA) |
-| RF-2 | PDF version 2.0 | [.github/workflows/ci.yml#L63](.github/workflows/ci.yml#L63), [.github/workflows/ci.yml#L82](.github/workflows/ci.yml#L82) | ✅ covered | "Compile (PDF 2.0)" + `%PDF-2.0` header check |
-| RF-3 | PDF/UA support | [.github/workflows/ci.yml#L74](.github/workflows/ci.yml#L74) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
-| RF-4 | PDF/A support | [.github/workflows/ci.yml#L74](.github/workflows/ci.yml#L74) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
+| RF-1 | PDF export support | [.github/workflows/ci.yml#L71](.github/workflows/ci.yml#L71) | ✅ covered | `typst compile` steps (PDF 2.0 and PDF/A+UA) |
+| RF-2 | PDF version 2.0 | [.github/workflows/ci.yml#L71](.github/workflows/ci.yml#L71), [.github/workflows/ci.yml#L90](.github/workflows/ci.yml#L90) | ✅ covered | "Compile (PDF 2.0)" + `%PDF-2.0` header check |
+| RF-3 | PDF/UA support | [.github/workflows/ci.yml#L82](.github/workflows/ci.yml#L82) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
+| RF-4 | PDF/A support | [.github/workflows/ci.yml#L82](.github/workflows/ci.yml#L82) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
 
 ## Internationalization (RI)
 
@@ -81,20 +81,21 @@ relevant implementation. Line numbers may shift as code evolves.
 |------|----------------------|-------------|--------|-------|
 | RE-0 | English example data file | [template/data_en.json](template/data_en.json) | 🔎 verified | Validated as RC-3 in CI (data files cannot carry annotations: top-level `additionalProperties: false`) |
 | RE-1 | German example data file | [template/data_de.json](template/data_de.json) | 🔎 verified | Validated as RC-4 in CI (same as RE-0) |
-| RE-2 | English PDF export | [template/main_en.pdf](template/main_en.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L49) |
-| RE-3 | German PDF export | [template/main_de.pdf](template/main_de.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L49) |
+| RE-2 | English PDF export | [template/main_en.pdf](template/main_en.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L74) |
+| RE-3 | German PDF export | [template/main_de.pdf](template/main_de.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L74) |
 
 ## Tooling (RT)
 
 | ID | Requirement (summary) | Artifact(s) | Status | Notes |
 |------|----------------------|-------------|--------|-------|
-| RT-0 | Typst version 0.15.1 | [typst.toml#L5](typst.toml#L5), [.github/workflows/ci.yml#L61](.github/workflows/ci.yml#L61) | ✅ covered | `compiler = "0.15.1"` annotated (RT-0); pinned `typst-version` in CI (RT-0) |
-| RT-1 | pdf-writer used for PDF generation | [.github/workflows/ci.yml#L64](.github/workflows/ci.yml#L64) | ✅ covered | Comment in "Compile (PDF 2.0)" step |
+| RT-0 | Typst version 0.15.1 | [typst.toml#L5](typst.toml#L5), [.github/workflows/ci.yml#L68](.github/workflows/ci.yml#L68) | ✅ covered | `compiler = "0.15.1"` annotated (RT-0); pinned `typst-version` in CI (RT-0) |
+| RT-1 | pdf-writer used for PDF generation | [.github/workflows/ci.yml#L72](.github/workflows/ci.yml#L72) | ✅ covered | Comment in "Compile (PDF 2.0)" step |
 | RT-2 | typstyle for formatting | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | `typstyle-action@v1.0.1` annotated (RT-2, RCI-3) |
-| RT-3 | jsonschema-cli for data validation | [.github/workflows/ci.yml#L35](.github/workflows/ci.yml#L35) | ✅ covered | Install step annotated (RT-3) |
+| RT-3 | jsonschema-cli for data validation | [.github/workflows/ci.yml#L38](.github/workflows/ci.yml#L38) | ✅ covered | Install step annotated (RT-3, RT-7) |
 | RT-4 | Spec consistency validated using an LLM | — | 🤝 process | Manual agent step |
-| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L119](.github/workflows/ci.yml#L119) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/` |
+| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L124](.github/workflows/ci.yml#L124) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/` |
 | RT-6 | Traceability matrix `TRACEABILITY.md`; annotations or classification per requirement; dangling IDs are errors; agent skill for automation | [TRACEABILITY.md](TRACEABILITY.md), [.agents/skills/typst-template-spec-traceability/SKILL.md](.agents/skills/typst-template-spec-traceability/SKILL.md), [scripts/traceability_check.py](.agents/skills/typst-template-spec-traceability/scripts/traceability_check.py) | ✅ covered | Implemented by the `typst-template-spec-traceability` skill and its checker script; this matrix is the RT-6 artifact |
+| RT-7 | Rust-based CLI tools in CI installed from pinned prebuilt release binaries (no `cargo install` in CI) | [.github/workflows/ci.yml#L37](.github/workflows/ci.yml#L37) | ✅ covered | CI comment and install step annotated (RT-3, RT-7); pinned tag `cli-v0.65.0` |
 
 ## Continuous Integration (RCI)
 
@@ -104,8 +105,8 @@ relevant implementation. Line numbers may shift as code evolves.
 | RCI-1 | Workflow stages from RL-0/RL-1 references; no change without confirmation | [.github/workflows/ci.yml#L1](.github/workflows/ci.yml#L1) | 🤝 process | Governance rule; artifact exists and is annotated (RCI-1) |
 | RCI-2 | Merge workflows, notify + confirm | [.github/workflows/ci.yml#L2](.github/workflows/ci.yml#L2) | 🤝 process | Agent workflow rule; annotated in workflow header |
 | RCI-3 | typstyle-action used | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | Same step as RT-2; annotated (RCI-3) |
-| RCI-4 | English PDF artifact on tagged commits | [.github/workflows/ci.yml#L101](.github/workflows/ci.yml#L101) | ✅ covered | "Upload english example PDF artifact (tagged)" |
-| RCI-5 | German PDF artifact on tagged commits | [.github/workflows/ci.yml#L108](.github/workflows/ci.yml#L108) | ✅ covered | "Upload german example PDF artifact (tagged)" |
+| RCI-4 | English PDF artifact on tagged commits | [.github/workflows/ci.yml#L109](.github/workflows/ci.yml#L109) | ✅ covered | "Upload english example PDF artifact (tagged)" |
+| RCI-5 | German PDF artifact on tagged commits | [.github/workflows/ci.yml#L116](.github/workflows/ci.yml#L116) ✅ covered | "Upload german example PDF artifact (tagged)" |
 
 ## Summary
 

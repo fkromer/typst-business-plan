@@ -173,6 +173,11 @@ integration with the locale data defined in the data model (RD-5 to RD-7).
   defined in this specification MUST be treated as errors. The agent skill
   `.agents/skills/typst-template-spec-traceability/` MUST be used for the automated parts
   of this check.
+- RT-7: Rust-based command-line tools used in CI (e.g. `jsonschema-cli`, see
+  RT-3) MUST be installed from a prebuilt release binary (e.g. the release
+  assets of the tool's upstream repository) instead of being compiled from
+  source in CI. In particular, `cargo install` MUST NOT be used in CI. The
+  binary version SHOULD be pinned to an explicit release tag.
 
 ## Continuous Integration (CI)
 

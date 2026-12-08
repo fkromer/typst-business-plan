@@ -34,10 +34,17 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Data validation via jsonschema-cli, the Rust CLI of the jsonschema
-      # crate (RT-3).
-      - name: Install jsonschema-cli (Rust CLI of the jsonschema crate)
-        run: cargo install jsonschema-cli
+      # Rust-based CLI tools in this workflow (RT-7) MUST be installed from
+      # pinned prebuilt release binaries instead of being compiled from
+      # source (no `cargo install`), to avoid slow Rust builds on every CI
+      # run. Data validation uses jsonschema-cli, the Rust CLI of the
+      # jsonschema crate (RT-3).
+      - name: Install jsonschema-cli (prebuilt release binary, RT-3, RT-7)
+        run: |
+          curl -fsSL \
+            https://github.com/Stranger6667/jsonschema-rs/releases/download/cli-v0.65.0/jsonschema-cli-x86_64-unknown-linux-musl.tar.gz \
+            | tar -xz -C /usr/local/bin jsonschema-cli
+          jsonschema --version
 
       - name: Validate english example data (RC-3)
         run: |
