@@ -196,3 +196,10 @@ integration with the locale data defined in the data model (RD-5 to RD-7).
   if a commit is tagged.
 - RCI-5: The German example pdf (related to RE-3) MUST be uploaded as artifact
   if a commit is tagged.
+- RCI-6: A [GitHub Release](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases)
+  MUST be created for the tag if a commit is tagged. The release MUST only be
+  created after all preceding CI stages (including PDF content validation,
+  RT-5) have succeeded.
+- RCI-7: The GitHub Release (RCI-6) MUST attach the example PDF exports as
+  release assets: the English and German example PDFs of RE-2 and RE-3 and
+  their PDF/A-3b + PDF/UA-1 variants (RF-3, RF-4).

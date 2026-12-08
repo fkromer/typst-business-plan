@@ -144,3 +144,33 @@ jobs:
 
       - name: Validate PDF content against example data (RT-5)
         run: python3 .agents/skills/typst-template-spec-pdf-export-validation/scripts/validate_pdf.py
+
+  # GitHub Release publishing for tagged commits (RCI-6, RCI-7). Only runs
+  # after all previous stages (including PDF content validation) succeeded.
+  release:
+    name: Release (tagged example PDFs)
+    runs-on: ubuntu-latest
+    needs: [validate-pdf]
+    if: startsWith(github.ref, 'refs/tags/')
+    permissions:
+      contents: write
+    steps:
+      - name: Download generated PDF artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: business-plan-pdfs
+          path: template
+
+      - name: Create GitHub release with example PDFs (RCI-6, RCI-7)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release create "$TAG" \
+            --verify-tag \
+            --title "$TAG" \
+            --generate-notes \
+            template/main_en.pdf \
+            template/main_de.pdf \
+            template/main_en_ua.pdf \
+            template/main_de_ua.pdf

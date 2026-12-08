@@ -107,6 +107,8 @@ relevant implementation. Line numbers may shift as code evolves.
 | RCI-3 | typstyle-action used | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | Same step as RT-2; annotated (RCI-3) |
 | RCI-4 | English PDF artifact on tagged commits | [.github/workflows/ci.yml#L109](.github/workflows/ci.yml#L109) | ✅ covered | "Upload english example PDF artifact (tagged)" |
 | RCI-5 | German PDF artifact on tagged commits | [.github/workflows/ci.yml#L116](.github/workflows/ci.yml#L116) ✅ covered | "Upload german example PDF artifact (tagged)" |
+| RCI-6 | GitHub Release created for tagged commits after all stages succeeded | [.github/workflows/ci.yml#L148](.github/workflows/ci.yml#L148) | ✅ covered | "Create GitHub release with example PDFs" step in `release` job; annotated (RCI-6, RCI-7) |
+| RCI-7 | Release assets: example PDFs incl. PDF/A-3b + PDF/UA-1 variants | [.github/workflows/ci.yml#L164](.github/workflows/ci.yml#L164) | ✅ covered | Same release step attaches all four example PDFs (RCI-6, RCI-7) |
 
 ## Summary
 
@@ -120,8 +122,8 @@ relevant implementation. Line numbers may shift as code evolves.
 | Internationalization (RI) | 4 | 4 | 0 | 0 | 0 |
 | Example (RE) | 4 | 0 | 4 | 0 | 0 |
 | Tooling (RT) | 7 | 6 | 0 | 1 | 0 |
-| CI (RCI) | 6 | 4 | 0 | 2 | 0 |
-| **Total** | **45** | **29** | **4** | **10** | **2** |
+| CI (RCI) | 8 | 6 | 0 | 2 | 0 |
+| **Total** | **47** | **31** | **4** | **10** | **2** |
 
 The remaining ⚠️ gaps (RD-3, RD-4) are **not** documentation-only: they demand
 actual compliance evidence (IDSA Rulebook / IDS Certification) that cannot be
