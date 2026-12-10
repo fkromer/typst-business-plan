@@ -189,6 +189,11 @@ jobs:
     permissions:
       contents: write
     steps:
+      # gh release create --verify-tag requires a git repository to resolve
+      # the tag, so the workspace must be checked out first.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Download generated PDF artifacts
         uses: actions/download-artifact@v4
         with:
