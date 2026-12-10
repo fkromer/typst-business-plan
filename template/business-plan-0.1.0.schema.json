@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://raw.githubusercontent.com/kromer/typst-business-plan/main/template/business-plan-0.1.0.schema.json",
   "title": "Business Plan Specification Schema 0.1.0",
-  "description": "JSON schema for the data file consumed by the typst-business-plan template (see template/data_en.json and template/data_de.json). The top-level properties map to the sections of the business plan in their canonical order; 'meta' holds the document metadata shown on the title page. Corresponds to SPEC.md requirements RD-0, RD-1, RD-2, RD-3 and RD-4; compliance with the IDSA Rulebook (RD-3) and IDS Certification (RD-4) is subject to manual review.",
+  "description": "JSON schema for the data file consumed by the typst-business-plan template (see template/data_company_en.json and template/data_company_de.json). The top-level properties map to the sections of the business plan in their canonical order; 'meta' holds the document metadata shown on the title page. Corresponds to SPEC.md requirements RD-0, RD-1, RD-2, RD-3 and RD-4; compliance with the IDSA Rulebook (RD-3) and IDS Certification (RD-4) is subject to manual review.",
   "type": "object",
   "properties": {
     "meta": {

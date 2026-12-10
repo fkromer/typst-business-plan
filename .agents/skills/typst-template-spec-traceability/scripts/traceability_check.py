@@ -30,8 +30,9 @@ ARTIFACTS = [
     "template/main_en.typ",
     "template/main_de.typ",
     "template/business-plan-0.1.0.schema.json",
-    "template/data_en.json",
-    "template/data_de.json",
+    "template/business-plan-0.2.0.schema.json",
+    "template/data_company_en.json",
+    "template/data_company_de.json",
     ".github/workflows/ci.yml",
     ".agents/skills/typst-template-spec-traceability/SKILL.md",
     "README.md",
@@ -40,7 +41,8 @@ ARTIFACTS = [
 # Requirements satisfied by process/analysis/governance rather than code
 # annotations. Keep in sync with .agents/skills/typst-template-spec-traceability/SKILL.md.
 PROCESS_IDS = {
-    "RS-0", "RS-1", "RS-2",
+    "RS-0", "RS-1", "RS-2", "RS-3", "RS-4", "RS-5", "RS-6", "RS-7", "RS-8",
+    "RS-9",
     "RL-0", "RL-1", "RL-2",
     "RF-0",
     "RT-4",
@@ -53,6 +55,10 @@ VERIFIED_IDS = {
     "RE-1",       # german example data, validated as RC-4 in CI
     "RE-2",       # english PDF generated + validated in CI build job
     "RE-3",       # german PDF generated + validated in CI build job
+    "RE-4",       # full-time freelancer example data, validated as RC-5 in CI
+    "RE-5",       # full-time freelancer PDF generated + validated in CI build job
+    "RE-6",       # part-time freelancer example data, validated as RC-6 in CI
+    "RE-7",       # part-time freelancer PDF generated + validated in CI build job
 }
 
 

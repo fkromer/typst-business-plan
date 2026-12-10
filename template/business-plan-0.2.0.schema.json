@@ -1,0 +1,512 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/kromer/typst-business-plan/main/template/business-plan-0.2.0.schema.json",
+  "title": "Business Plan Specification Schema 0.2.0",
+  "description": "JSON schema for the data file consumed by the typst-business-plan template (see template/data_company_en.json and template/data_company_de.json). The top-level properties map to the sections of the business plan in their canonical order; 'meta' holds the document metadata shown on the title page. The plan type is declared via meta.plan-type ('company', 'freelancer-full-time' or 'freelancer-part-time'; defaults to 'company' when absent) and the set of required (mandatory) top-level properties differs per plan type (SPEC.md RD-8): company plans require the full section set (RS-4 to RS-8), full-time freelancer plans additionally require 'location' and 'operations' (RS-3, fachkundige Stellungnahme), and part-time freelancer plans treat 'location', 'operations' and 'partners' as optional. Corresponds to SPEC.md requirements RD-0, RD-1, RD-2, RD-3, RD-4 and RD-8; compliance with the IDSA Rulebook (RD-3) and IDS Certification (RD-4) is subject to manual review.",
+  "type": "object",
+  "properties": {
+    "meta": {
+      "type": "object",
+      "description": "Document metadata rendered on the title page.",
+      "properties": {
+        "title": {
+          "type": "string",
+          "description": "Main title of the business plan document."
+        },
+        "subtitle": {
+          "type": "string",
+          "description": "Optional subtitle, typically company name and tagline."
+        },
+        "author": {
+          "description": "Optional author or list of authors (founders).",
+          "oneOf": [
+            { "type": "string" },
+            {
+              "type": "array",
+              "items": { "type": "string" },
+              "minItems": 1
+            }
+          ]
+        },
+        "date": {
+          "type": "string",
+          "description": "Optional date or period, e.g. 'Januar 2026'."
+        },
+        "plan-type": {
+          "type": "string",
+          "description": "Type of business plan the data file describes; selects the set of required (mandatory) top-level properties via the conditional schema rules below (SPEC.md RD-8). Defaults to 'company' when absent so that data files written for schema 0.1.0 remain valid.",
+          "enum": ["company", "freelancer-full-time", "freelancer-part-time"],
+          "default": "company"
+        },
+        "locale": {
+          "type": "string",
+          "description": "Locale (BCP-47 language-REGION) selecting section titles, built-in labels and number/currency formatting (SPEC.md RD-5 to RD-7). European regions plus en-US for translation purposes (RD-6); defaults to 'de-DE' when absent.",
+          "enum": [
+            "de-DE", "de-AT", "de-BE", "de-CH", "de-LI", "de-LU",
+            "en-GB", "en-IE", "en-MT", "en-US", "cy-GB", "gd-GB",
+            "fr-FR", "fr-BE", "fr-LU", "fr-CH", "br-FR", "co-FR",
+            "it-IT", "it-CH", "sc-IT", "sl-IT",
+            "nl-NL", "nl-BE",
+            "es-ES", "ca-ES", "eu-ES", "gl-ES",
+            "pt-PT",
+            "ga-IE", "mt-MT",
+            "da-DK", "sv-SE", "sv-FI", "nb-NO", "nn-NO", "is-IS", "fo-FO",
+            "et-EE", "lv-LV", "lt-LT",
+            "pl-PL", "cs-CZ", "sk-SK", "hu-HU", "ro-RO", "bg-BG",
+            "el-GR", "el-CY", "hr-HR", "sl-SI", "sr-RS", "mk-MK", "sq-AL",
+            "tr-TR", "uk-UA", "be-BY", "ru-RU"
+          ],
+          "default": "de-DE"
+        }
+      },
+      "required": ["title"],
+      "additionalProperties": false
+    },
+    "executive-summary": {
+      "$ref": "#/$defs/executiveSummary"
+    },
+    "motivation": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "business-idea": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "founders": {
+      "$ref": "#/$defs/founders"
+    },
+    "market": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "competition": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "location": {
+      "$ref": "#/$defs/location"
+    },
+    "marketing": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "operations": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "partners": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "legal-form": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "outlook": {
+      "$ref": "#/$defs/contentSection"
+    },
+    "financing": {
+      "$ref": "#/$defs/financing"
+    },
+    "profitability": {
+      "$ref": "#/$defs/profitability"
+    },
+    "liquidity-plan": {
+      "$ref": "#/$defs/liquidityPlan"
+    },
+    "private-costs": {
+      "$ref": "#/$defs/plannedTable"
+    },
+    "appendix": {
+      "$ref": "#/$defs/contentSection"
+    }
+  },
+  "required": [
+    "meta",
+    "executive-summary",
+    "motivation",
+    "business-idea",
+    "founders",
+    "market",
+    "competition",
+    "marketing",
+    "legal-form",
+    "outlook",
+    "financing",
+    "profitability",
+    "liquidity-plan",
+    "private-costs",
+    "appendix"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "description": "Plan type 'company' or plan type absent (default 'company', RD-8): company business plans (RS-4 to RS-8) require the full section set.",
+        "properties": {
+          "meta": {
+            "properties": {
+              "plan-type": { "enum": ["company"] }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": ["location", "operations", "partners"]
+      }
+    },
+    {
+      "if": {
+        "description": "Plan type 'freelancer-full-time' (RD-8): full-time freelancer / solo self-employed business plans (RS-3, fachkundige Stellungnahme) additionally require 'location' and 'operations'; 'partners' is optional.",
+        "properties": {
+          "meta": {
+            "required": ["plan-type"],
+            "properties": {
+              "plan-type": { "const": "freelancer-full-time" }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": ["location", "operations"]
+      }
+    },
+    {
+      "if": {
+        "description": "Plan type 'freelancer-part-time' (RD-8): part-time (nebenberuflich) business plans treat 'location', 'operations' and 'partners' as optional; no additional requirements beyond the common base set.",
+        "properties": {
+          "meta": {
+            "required": ["plan-type"],
+            "properties": {
+              "plan-type": { "const": "freelancer-part-time" }
+            }
+          }
+        }
+      },
+      "then": {
+        "required": [],
+        "description": "No additional required properties beyond the common base set for part-time freelancer business plans (RD-8)."
+      }
+    }
+  ],
+  "$defs": {
+    "contentSection": {
+      "type": "object",
+      "description": "Generic section rendered from optional prose text, bullet points and/or a table.",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Prose paragraph(s) introducing the section."
+        },
+        "bullets": {
+          "type": "array",
+          "description": "Bullet points elaborating the section.",
+          "items": { "type": "string" }
+        },
+        "table": {
+          "$ref": "#/$defs/table"
+        }
+      },
+      "additionalProperties": false
+    },
+    "executiveSummary": {
+      "type": "object",
+      "description": "Kurzfassung of the business plan with key figures, chances and risks.",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Prose summary of the business plan."
+        },
+        "key-figures": {
+          "type": "object",
+          "description": "Named key figures; values may be numeric amounts (rendered as currency) or short strings (e.g. 'Q2 2026').",
+          "additionalProperties": {
+            "type": ["number", "string"]
+          }
+        },
+        "chances": {
+          "type": "array",
+          "description": "Opportunities of the business idea.",
+          "items": { "type": "string" }
+        },
+        "risks": {
+          "type": "array",
+          "description": "Risks of the business idea.",
+          "items": { "type": "string" }
+        }
+      },
+      "additionalProperties": false
+    },
+    "founders": {
+      "type": "object",
+      "description": "Founding team with commercial skills and industry experience.",
+      "properties": {
+        "team": {
+          "type": "array",
+          "description": "The founders and managers.",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string",
+                "description": "Full name of the person."
+              },
+              "role": {
+                "type": "string",
+                "description": "Role in the company, e.g. areas of responsibility."
+              },
+              "background": {
+                "type": "string",
+                "description": "Optional professional background (Werdegang)."
+              },
+              "qualifications": {
+                "type": "string",
+                "description": "Optional qualifications and skills."
+              }
+            },
+            "required": ["name", "role"],
+            "additionalProperties": false
+          }
+        },
+        "commercial-skills": {
+          "type": "string",
+          "description": "Statement on commercial/kaufmännische skills of the team."
+        },
+        "industry-experience": {
+          "type": "string",
+          "description": "Statement on industry experience of the team."
+        }
+      },
+      "required": ["team"],
+      "additionalProperties": false
+    },
+    "location": {
+      "type": "object",
+      "description": "Business location section with optional weighted scoring matrix (Standortbewertung).",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Prose description of the location decision and criteria."
+        },
+        "matrix": {
+          "type": "object",
+          "description": "Weighted location scoring matrix.",
+          "properties": {
+            "options": {
+              "type": "array",
+              "description": "Location options to compare, e.g. 'Standort A'.",
+              "items": { "type": "string" },
+              "minItems": 1
+            },
+            "factors": {
+              "type": "array",
+              "description": "Assessment factors with weights and per-option ratings.",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "factor": {
+                    "type": "string",
+                    "description": "Name of the assessment factor, e.g. 'Miethöhe'."
+                  },
+                  "weight": {
+                    "type": "number",
+                    "description": "Weight of the factor in the scoring."
+                  },
+                  "ratings": {
+                    "type": "array",
+                    "description": "Rating of the factor for each location option (one rating per option).",
+                    "items": { "type": "number" },
+                    "minItems": 1
+                  }
+                },
+                "required": ["factor", "weight", "ratings"],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            }
+          },
+          "required": ["options", "factors"],
+          "additionalProperties": false
+        }
+      },
+      "required": ["text"],
+      "additionalProperties": false
+    },
+    "financing": {
+      "type": "object",
+      "description": "Financing section: capital requirements, financing plan and funding options.",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Prose description of the overall financing."
+        },
+        "capital-requirements": {
+          "type": "object",
+          "description": "Kapitalbedarfsplan: groups of capital requirements (e.g. 'Anlagevermögen', 'Umlaufvermögen', 'Betriebsmittel', 'Gründungskosten'), each mapping item labels to amounts.",
+          "additionalProperties": {
+            "$ref": "#/$defs/labeledAmounts"
+          },
+          "minProperties": 1
+        },
+        "financing-plan": {
+          "type": "object",
+          "description": "Finanzierungsplan: sources of funds.",
+          "properties": {
+            "equity": {
+              "$ref": "#/$defs/labeledAmounts",
+              "description": "Eigenmittel: equity items mapped to amounts."
+            },
+            "debt": {
+              "$ref": "#/$defs/labeledAmounts",
+              "description": "Fremdmittel: debt items mapped to amounts."
+            }
+          },
+          "additionalProperties": false
+        },
+        "funding": {
+          "$ref": "#/$defs/contentSection",
+          "description": "Fördermöglichkeiten: grants and subsidies, typically as bullet points."
+        }
+      },
+      "required": ["text"],
+      "additionalProperties": false
+    },
+    "profitability": {
+      "type": "object",
+      "description": "Rentabilitätsvorschau: multi-year profit forecast and break-even analysis.",
+      "properties": {
+        "text": {
+          "type": "string",
+          "description": "Prose description of the forecast methodology and assumptions."
+        },
+        "planned-table": {
+          "$ref": "#/$defs/plannedTable"
+        },
+        "break-even": {
+          "$ref": "#/$defs/breakEven"
+        }
+      },
+      "required": ["text"],
+      "additionalProperties": false
+    },
+    "plannedTable": {
+      "type": "object",
+      "description": "Multi-year table: one column per year, rows of a label followed by one amount per year. Row labels starting with '=' are rendered as bold subtotal/result rows.",
+      "properties": {
+        "years": {
+          "type": "array",
+          "description": "Column headers, typically years e.g. '2026'.",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "rows": {
+          "type": "array",
+          "description": "Table rows: a label followed by one numeric amount per year.",
+          "items": {
+            "type": "array",
+            "prefixItems": [{ "type": "string" }],
+            "items": { "type": "number" },
+            "minItems": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": ["years", "rows"],
+      "additionalProperties": false
+    },
+    "breakEven": {
+      "type": "object",
+      "description": "Break-even (Mindestumsatz) analysis parameters.",
+      "properties": {
+        "fixed-costs": {
+          "type": "number",
+          "description": "Total fixed costs per period."
+        },
+        "price-per-unit": {
+          "type": "number",
+          "description": "Net sales price per unit."
+        },
+        "variable-cost-per-unit": {
+          "type": "number",
+          "description": "Variable costs per unit."
+        },
+        "note": {
+          "type": "string",
+          "description": "Optional note on the calculation basis."
+        }
+      },
+      "required": ["fixed-costs", "price-per-unit", "variable-cost-per-unit"],
+      "additionalProperties": false
+    },
+    "liquidityPlan": {
+      "type": "object",
+      "description": "Liquiditätsplan: monthly liquidity plan with receipts (Einnahmen) and expenditures (Ausgaben).",
+      "properties": {
+        "months": {
+          "type": "array",
+          "description": "Column headers, typically the month names 'Jan' … 'Dez'.",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "opening-balance": {
+          "type": "number",
+          "description": "Optional opening balance of the first month; defaults to 0."
+        },
+        "einnahmen": {
+          "type": "array",
+          "description": "Receipt rows.",
+          "items": { "$ref": "#/$defs/liquidityRow" },
+          "minItems": 1
+        },
+        "ausgaben": {
+          "type": "array",
+          "description": "Expenditure rows.",
+          "items": { "$ref": "#/$defs/liquidityRow" },
+          "minItems": 1
+        }
+      },
+      "required": ["months", "einnahmen", "ausgaben"],
+      "additionalProperties": false
+    },
+    "liquidityRow": {
+      "type": "object",
+      "description": "One row of the liquidity plan with a value per month.",
+      "properties": {
+        "label": {
+          "type": "string",
+          "description": "Row label, e.g. 'Umsatzerlöse'."
+        },
+        "values": {
+          "type": "array",
+          "description": "One amount per month (may be shorter than 'months'; missing months count as 0).",
+          "items": { "type": "number" }
+        }
+      },
+      "required": ["label", "values"],
+      "additionalProperties": false
+    },
+    "table": {
+      "type": "object",
+      "description": "Generic table with a header row and rows of text cells.",
+      "properties": {
+        "header": {
+          "type": "array",
+          "description": "Column headers.",
+          "items": { "type": "string" },
+          "minItems": 1
+        },
+        "rows": {
+          "type": "array",
+          "description": "Table rows; each row has one cell per column.",
+          "items": {
+            "type": "array",
+            "items": { "type": "string" }
+          }
+        }
+      },
+      "required": ["header", "rows"],
+      "additionalProperties": false
+    },
+    "labeledAmounts": {
+      "type": "object",
+      "description": "Mapping of item labels to monetary amounts, e.g. { 'Lagertechnik': 15000 }.",
+      "additionalProperties": {
+        "type": "number"
+      },
+      "minProperties": 1
+    }
+  }
+}

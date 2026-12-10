@@ -1,0 +1,242 @@
+{
+  "meta": {
+    "title": "Businessplan",
+    "subtitle": "Anna Beispiel – Freiberufliche Softwareentwicklung und IT-Beratung",
+    "author": "Anna Beispiel",
+    "date": "Mai 2026",
+    "locale": "de-DE"
+  },
+  "executive-summary": {
+    "text": "Anna Beispiel gründet als Solo-Selbstständige in der IT: individuelle Softwareentwicklung, Schnittstellenintegration und IT-Beratung für kleine und mittlere Unternehmen in der Metropolregion Nürnberg/Fürth. Der Kapitalbedarf ist mit 9.000 € bewusst gering; die private Lebenshaltung ist in der Startphase durch den Gründungszuschuss der Agentur für Arbeit (§ 93 SGB III) abgesichert. Bei einem Netto-Stundensatz von 85 € liegt die Gewinnschwelle bei 375 fakturierbaren Stunden je Jahr (31.875 € Umsatz) – ein Wert, der ab dem zweiten Geschäftsjahr deutlich übertroffen wird.",
+    "key-figures": {
+      "Kapitalbedarf": 9000,
+      "Eigenmittel": 6000,
+      "Fremdkapitalbedarf": 3000,
+      "Gründungszuschuss (12 Monate)": 18000,
+      "Break-even-Umsatz (p. a.)": 31875,
+      "Start der Gründung": "Juli 2026"
+    },
+    "chances": [
+      "Knappe IT-Fachkräfte: kleine und mittlere Unternehmen suchen lokal erreichbare Partner für Individualsoftware statt teurer Großagenturen.",
+      "Wiederkehrende Umsätze durch Wartungs- und Supportverträge glätten die Auslastung.",
+      "Empfehlungsmarketing im bestehenden beruflichen Netzwerk senkt die Akquisitionskosten."
+    ],
+    "risks": [
+      "Auslastungsrisiko in der Anlaufphase; abgemildert durch Gründungszuschuss und Liquiditätsreserve.",
+      "Technologischer Wandel erfordert laufende Weiterbildung.",
+      "Ausfallrisiko bei Zahlungsmoral kleiner Kunden; abgemildert durch Anzahlungs- und Meilensteinrechnungen."
+    ]
+  },
+  "motivation": {
+    "text": "Nach acht Jahren Anstellung als Softwareentwicklerin möchte ich meine Arbeitszeit selbst bestimmen und genau die Projekte umsetzen, bei denen ich kleinen Unternehmen messbar weiterhelfe. Die Selbstständigkeit erlaubt mir, Qualität und Nähe zu den Kundinnen und Kunden als klares Verkaufsargument zu leben – nachhaltiger als jede reine Preiskonkurrenz.",
+    "bullets": [
+      "Persönliche Stärken: strukturierte Arbeitsweise, Kommunikationsstärke, Umsetzungsdisziplin.",
+      "Vollzeitengagement ab dem ersten Tag der Selbstständigkeit.",
+      "Finanzielles Polster und Rückhalt im privaten Umfeld sind vorhanden."
+    ]
+  },
+  "business-idea": {
+    "text": "Angeboten werden individuelle Softwareentwicklung, Schnittstellenintegration und IT-Beratung im B2B-Umfeld. Im Fokus stehen kleine und mittlere Unternehmen ohne eigene IT-Abteilung: vom digitalisierten Formularprozess bis zur Anbindung von Warenwirtschaft und Website. Monatliche Wartungsverträge sorgen zusätzlich für planbare, wiederkehrende Umsätze.",
+    "bullets": [
+      "Problemlösung: Standardsoftware deckt KMU-Prozesse oft nur unvollständig ab; Individualentwicklung ist bei Großagenturen für kleine Betriebe kaum bezahlbar.",
+      "Kundennutzen: schneller Return on Investment durch schlank automatisierte Prozesse und lokale Erreichbarkeit.",
+      "Abgrenzung: kein Offshore-Vertrieb, sondern eine feste Ansprechpartnerin vom Erstgespräch bis zur Wartung."
+    ],
+    "table": {
+      "header": ["Leistung", "Beschreibung", "Preis (netto)"],
+      "rows": [
+        ["Softwareentwicklung", "Individuelle Web-Apps, Schnittstellen, Prozessautomatisierung", "85 €/Stunde"],
+        ["IT-Beratung", "Workshops, Prozess- und Architekturberatung", "640 €/Tag"],
+        ["Wartung und Support", "Monatlicher Retainer inklusive Updates und Hotline", "ab 300 €/Monat"]
+      ]
+    }
+  },
+  "founders": {
+    "team": [
+      {
+        "name": "Anna Beispiel",
+        "role": "Inhaberin – Entwicklung, Beratung, Vertrieb",
+        "background": "M. Sc. Informatik; acht Jahre bei einem Softwareanbieter angestellt, zuletzt als Senior Frontend-Entwicklerin mit Projektleitung und Budgetverantwortung.",
+        "qualifications": "Zertifizierungen für Cloud-Plattformen und Webtechnologien; geplante Gründungsberatung der IHK und eines Steuerberaters."
+      }
+    ],
+    "commercial-skills": "Kaufmännische Grundkenntnisse durch Projektleitung und Budgetverantwortung; kaufmännische Aufgaben (Buchhaltung, Steuern) werden an einen Steuerberater und einen Buchhaltungsservice delegiert; Besuch eines Gründungsseminars ist eingeplant.",
+    "industry-experience": "Acht Jahre Softwareentwicklung, davon fünf Jahre im B2B-Umfeld mit direktem Kundenkontakt."
+  },
+  "market": {
+    "text": "Zielgruppe sind kleine und mittlere Unternehmen (5–100 Beschäftigte) ohne eigene IT-Abteilung in der Metropolregion Nürnberg/Fürth/Erlangen. Typische Anlässe sind Prozessautomatisierung, E-Commerce-Anbindung und die Modernisierung von Altanwendungen.",
+    "bullets": [
+      "Erreichbarkeit: LinkedIn und Xing, IHK-Anbieterverzeichnis, Empfehlungen, regionale Netzwerke.",
+      "Erste Kundenkontakte: zwei Pilotprojekte zugesagt (Handelsbetrieb, Praxisklinik), Gespräche mit drei weiteren Interessenten.",
+      "Bedarf: laut Branchenberichten planen kleine Unternehmen steigende IT-Budgets, insbesondere für Automatisierung und Cloud-Migration.",
+      "Risikobegrenzung: kein Kunde soll mehr als 25 % des Jahresumsatzes ausmachen."
+    ]
+  },
+  "competition": {
+    "text": "Der Wettbewerb gliedert sich in überregionale Softwareagenturen, Offshore-Anbieter und Plattform-Freelancer. Für kleine Auftragsvolumina mit persönlicher Betreuung gibt es in der Region nur wenige spezialisierte Einzelanbieter.",
+    "table": {
+      "header": ["Wettbewerber", "Stärken", "Schwächen", "Unsere Antwort"],
+      "rows": [
+        ["Große Softwareagenturen", "Full-Service, Referenzen", "hohe Tagessätze, Mindestbudgets", "schlanke Kostenstruktur, Einstieg ab kleinem Budget"],
+        ["Offshore-Anbieter", "niedrige Stundensätze", "Zeitzonen, Sprach- und Qualitätsbarrieren", "lokale Erreichbarkeit, verbindliche Deadlines"],
+        ["Plattform-Freelancer", "flexibel, schnell verfügbar", "unpersönlich, wechselnde Ansprechpartner", "feste Ansprechpartnerin, Wartungsverträge mit Garantien"]
+      ]
+    },
+    "bullets": [
+      "Wettbewerbsvorteil: Kombination aus technischer Breite (Frontend, Backend, Schnittstellen) und regionaler persönlicher Betreuung.",
+      "Nachhaltigkeit des Vorteils: wiederkehrende Wartungsverträge und langfristige Kundenbeziehungen sind schwer kopierbar.",
+      "Branchenübliche Preislage: Einzelanbieter im IT-Bereich erzielen typischerweise Stundensätze zwischen 70 € und 110 €."
+    ]
+  },
+  "location": {
+    "text": "Als Alleinarbeitende ist kein klassischer Gewerbestandort erforderlich. Geprüft werden drei Arbeitsmodelle: Homeoffice, ein fester Arbeitsplatz im Coworking-Space und eine Teilzeitfläche in einer Bürogemeinschaft mit anderen IT-Dienstleistern. Bewertet werden Kosten, fachlicher Austausch, Kundentermine vor Ort sowie Konzentration und Arbeitsklima.",
+    "matrix": {
+      "options": ["Homeoffice", "Coworking", "Bürogemeinschaft"],
+      "factors": [
+        { "factor": "Kosten", "weight": 9, "ratings": [5, 3, 4] },
+        { "factor": "Fachlicher Austausch", "weight": 7, "ratings": [2, 5, 4] },
+        { "factor": "Kundentermine vor Ort", "weight": 6, "ratings": [3, 4, 4] },
+        { "factor": "Konzentration und Arbeitsklima", "weight": 8, "ratings": [5, 3, 4] }
+      ]
+    }
+  },
+  "marketing": {
+    "text": "Kalkuliert wird ein Netto-Stundensatz von 85 € – damit liege ich unterhalb der Tagessätze großer Agenturen, aber deutlich über Offshore-Niveau. Preisnachlässe sind nur bei Jahres-Wartungsverträgen geplant (5 %).",
+    "table": {
+      "header": ["Maßnahme", "Beschreibung", "Budget p. a."],
+      "rows": [
+        ["Website mit Referenzen", "Eigenbau mit Blog und Fallstudien", "800 € (Hosting, Domain)"],
+        ["LinkedIn und Xing", "Fachbeiträge und aktives Networking, zwei Beiträge pro Monat", "600 € (Tools)"],
+        ["IHK-Anbieterverzeichnis und Netzwerke", "Eintrag, Vorträge in Gründer- und Unternehmerstammtischen", "400 €"],
+        ["Empfehlungsmarketing", "Vergütung für vermittelte Projekte (5 % des Auftragswerts)", "erfolgsabhängig"]
+      ]
+    },
+    "bullets": [
+      "Vertriebskanäle: Direktakquise über das berufliche Netzwerk, Empfehlungen, Anbieterverzeichnisse.",
+      "Zusatzleistungen: kostenloses Erstgespräch mit grober Aufwandseinschätzung."
+    ]
+  },
+  "operations": {
+    "text": "Die Auftragsabwicklung folgt einem standardisierten Ablauf: Erstgespräch, schriftliches Angebot mit Aufwandsschätzung, Meilensteinentwicklung mit Abnahmeterminen, Übergabe und optionaler Wartungsvertrag. Entwicklung, Projektmanagement und Abrechnung erfolgen in Alleinarbeit; kaufmännische Aufgaben sind delegiert.",
+    "bullets": [
+      "Ressourcen: eigener Laptop und Softwarelizenzen, Homeoffice-Arbeitsplatz, Coworking-Tagesflächen für Kundentermine.",
+      "Zahlungsbedingungen: Rechnung mit 14 Tagen Zahlungsziel, 30 % Anzahlung bei Projekten ab 5.000 €.",
+      "Auftragsplanung: Kapazitätsplan mit maximal 20 fakturierbaren Stunden pro Woche.",
+      "Weiterentwicklung: ab Jahr 2 Aufbau eines Subunternehmer-Netzwerks für Lastspitzen."
+    ]
+  },
+  "partners": {
+    "text": "Gestartet wird mit zwei verbindlich zugesagten Pilotkunden sowie mit Partnern für kaufmännische Dienstleistungen und Auslastungsspitzen. Die Kontakte bestehen; Rahmenvereinbarungen werden nach der Gründung unterzeichnet.",
+    "bullets": [
+      "Steuerberatung Muster & Kollegen – laufende Buchhaltung und Jahresabschluss",
+      "Coworking Nord GmbH – Tagesarbeitsplätze und Besprechungsräume für Kundentermine",
+      "Freiberufliche DevOps-Spezialistin (Kollegin) – Subunternehmerin für Lastspitzen und Spezialthemen"
+    ]
+  },
+  "legal-form": {
+    "text": "Die Tätigkeit wird als Freiberuflerin nach § 18 EStG aufgenommen (Softwareentwicklung mit individueller Problemlösung als ingenieurähnliche Dienstleistung; die genaue Einordnung wird mit dem Steuerberater bestätigt), sodass keine Gewerbeanmeldung erforderlich ist. Es gilt die persönliche Haftung; dem begegnet eine Berufshaftpflichtversicherung für IT- und Vermögensschäden ab dem ersten Projekt. Eine Umwandlung in eine Rechtsform mit Haftungsbeschränkung bleibt für eine spätere Ausweitung des Geschäftsbetriebs geprüft."
+  },
+  "outlook": {
+    "text": "Ziel ist eine tragfähige Vollexistenz aus der Selbstständigkeit – ohne Gründungszuschuss – ab dem zweiten Geschäftsjahr.",
+    "bullets": [
+      "Jahr 1 (ab Juli 2026): Markteintritt, zwei Pilotprojekte, Aufbau von Referenzen, Umsatz 17.000 € (unterjährig).",
+      "Jahr 2: Ausbau der Wartungsverträge auf fünf Kunden, Umsatz 42.500 €, Gewinn vor Steuern rund 19.500 €.",
+      "Jahr 3: Auslastung von rund 600 fakturierbaren Stunden, Umsatz 51.000 €, Gewinn vor Steuern rund 24.300 €.",
+      "Langfristig: Aufbau eines Subunternehmer-Netzwerks, um auch größere Projekte annehmen zu können."
+    ]
+  },
+  "financing": {
+    "text": "Der Kapitalbedarf ist mit 9.000 € bewusst gering, da auf Geschäftsräume und Personal verzichtet wird. Die Eigenmittelquote von 67 % (6.000 € von 9.000 €) liegt deutlich über den von Hausbanken üblicherweise geforderten 15 %; die Restfinanzierung erfolgt über ein zinsloses Privatdarlehen. Die private Lebenshaltung ist in den ersten zwölf Monaten durch den Gründungszuschuss der Agentur für Arbeit (§ 93 SGB III) abgesichert.",
+    "capital-requirements": {
+      "Anlagevermögen": {
+        "Laptop und Peripherie": 2500,
+        "Softwarelizenzen (Jahreslizenz)": 1200,
+        "Homeoffice-Einrichtung": 800
+      },
+      "Betriebsmittel": {
+        "Liquiditätsreserve (aus Liquiditätsplanung)": 2500
+      },
+      "Gründungskosten": {
+        "Registrierung und Freiberufler-Anmeldung": 200,
+        "Beratung (IHK, Steuerberater, Gründungsseminar)": 1000,
+        "Website, Visitenkarten, Marktauftritt": 800
+      }
+    },
+    "financing-plan": {
+      "equity": {
+        "Barvermögen": 6000
+      },
+      "debt": {
+        "Privatdarlehen (Familie, zinsfrei)": 3000
+      }
+    },
+    "funding": {
+      "bullets": [
+        "Gründungszuschuss der Agentur für Arbeit nach § 93 SGB III für zwölf Monate (ALG-I-Basis plus 300 €), beantragt; die fachkundige Stellungnahme der IHK liegt bei.",
+        "Beratungsgutschein für Gründungen aus der Arbeitslosigkeit (AVGS), für Gründungscoaching eingeplant.",
+        "KfW ERP-Gründerkredit StartGeld als Rückfalloption, falls sich der Finanzierungsbedarf erhöht."
+      ]
+    }
+  },
+  "profitability": {
+    "text": "Die Ertragsvorschau ist konservativ kalkuliert: Für das erste, unterjährige Geschäftsjahr (Gründung im Juli 2026) sind nur 200 fakturierbare Stunden angesetzt, im zweiten Jahr 500 und im dritten Jahr 600 Stunden. Die Kranken- und Pflegeversicherung wird als verpflichtender Mindestbeitrag von zunächst 450 € pro Monat veranschlagt; die Einkommensteuer ist in den Gewinnzeilen noch nicht abgezogen.",
+    "planned-table": {
+      "years": ["2026", "2027", "2028"],
+      "rows": [
+        ["Umsatzerlöse", 17000, 42500, 51000],
+        ["- Variable Projektkosten", 1000, 2500, 3000],
+        ["= Deckungsbeitrag", 16000, 40000, 48000],
+        ["- Fixkosten (Büro, Software, Versicherungen)", 3000, 6600, 7200],
+        ["- Kranken- und Pflegeversicherung", 2700, 5400, 6000],
+        ["- Altersvorsorge", 1200, 3600, 4800],
+        ["- Werbung, Fortbildung, Sonstiges", 1800, 4900, 5700],
+        ["= Gewinn vor Steuern", 7300, 19500, 24300]
+      ]
+    },
+    "break-even": {
+      "fixed-costs": 30000,
+      "price-per-unit": 85,
+      "variable-cost-per-unit": 5,
+      "note": "Die Fixkosten je Jahr enthalten betriebliche Fixkosten von rund 6.000 € sowie angestrebte private Entnahmen von 24.000 €. Bei 80 € Deckungsbeitrag je Stunde liegt die Gewinnschwelle bei 375 fakturierbaren Stunden je Jahr (31.875 € Umsatz); geplant sind 500 Stunden im zweiten und 600 Stunden im dritten Geschäftsjahr."
+    }
+  },
+  "liquidity-plan": {
+    "months": ["Jul", "Aug", "Sep", "Okt", "Nov", "Dez", "Jan", "Feb", "Mär", "Apr", "Mai", "Jun"],
+    "opening-balance": 6000,
+    "einnahmen": [
+      { "label": "Umsatzerlöse", "values": [0, 2000, 3000, 3500, 4000, 4500, 3500, 3500, 3500, 4000, 4000, 4000] },
+      { "label": "Gründungszuschuss (Agentur für Arbeit)", "values": [1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500, 1500] },
+      { "label": "Privatdarlehen (Familie)", "values": [1500, 1500, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Privateinlage", "values": [6000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }
+    ],
+    "ausgaben": [
+      { "label": "Investitionen", "values": [5000, 2000, 2000, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Kranken- und Pflegeversicherung", "values": [450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450] },
+      { "label": "Fixkosten (Büro, Software, Versicherungen)", "values": [500, 500, 500, 500, 500, 500, 500, 500, 500, 500, 500, 500] },
+      { "label": "Altersvorsorge", "values": [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200] },
+      { "label": "Werbung, Fortbildung, Sonstiges", "values": [300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300, 300] },
+      { "label": "Darlehenstilgung", "values": [125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125, 125] },
+      { "label": "Private Entnahmen", "values": [1400, 1400, 1400, 1400, 1400, 1400, 1400, 1400, 1400, 1400, 1400, 1400] }
+    ]
+  },
+  "private-costs": {
+    "years": ["2026", "2027", "2028"],
+    "rows": [
+      ["Kranken- und Pflegeversicherung", 2700, 5400, 6000],
+      ["Altersvorsorge", 1200, 3600, 4800],
+      ["Private Miete", 5400, 10800, 10800],
+      ["Lebensunterhalt", 3000, 6000, 8400],
+      ["Tilgung Privatdarlehen (privat)", 750, 1500, 750]
+    ]
+  },
+  "appendix": {
+    "bullets": [
+      "Lebenslauf und Zertifikatsnachweise (Cloud-Plattform, Webtechnologien)",
+      "Nachweis Eigenmittel (Kontoauszüge)",
+      "Zusagen der Pilotkunden (E-Mail-Korrespondenz)",
+      "Angebote für Laptop, Softwarelizenzen und Homeoffice-Einrichtung",
+      "Fachkundige Stellungnahme der IHK (Entwurf)",
+      "Nachweis Beratungsgutschein (AVGS)"
+    ]
+  }
+}

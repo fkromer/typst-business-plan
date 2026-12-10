@@ -38,8 +38,8 @@ notified and confirm the resolution of inconsistencies."
    touching the JSON schema, see cautions below). Do not guess.
 5. **Verify the implementation matches the spec** after any spec change:
    - `template/`: `lib.typ`, `template/main_en.typ`, `template/main_de.typ`,
-     `template/business-plan-0.1.0.schema.json`, `template/data_en.json`,
-     `template/data_de.json`;
+     `template/business-plan-0.1.0.schema.json`, `template/data_company_en.json`,
+     `template/data_company_de.json`;
    - `.github/workflows/ci.yml`;
    - `README.md`.
    Only change code after the user confirmed (required by RS-2, RL-2, RCI-2 for

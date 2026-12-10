@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "title": "Businessplan",
+    "subtitle": "Max Beispiel – Nebenberufliche Selbständigkeit als Webdesigner",
+    "author": "Max Beispiel",
+    "date": "Mai 2026",
+    "locale": "de-DE"
+  },
+  "executive-summary": {
+    "text": "Max Beispiel baut nebenberuflich eine Selbständigkeit als Webdesigner auf: Konzeption, Umsetzung und Wartung von Websites für kleine Unternehmen, Vereine und Selbstständige in der Region Stuttgart. Die private Lebenshaltung ist vollständig durch das Netto-Gehalt der angestellten Tätigkeit abgesichert; der Kapitalbedarf ist mit 4.000 € bewusst gering. Bei einem Misch-Stundensatz von 65 € liegt die Gewinnschwelle bei 110 fakturierbaren Stunden je Jahr (7.150 € Umsatz) – geplant sind 150 Stunden im ersten, unterjährigen Halbjahr und 350 Stunden im zweiten Geschäftsjahr. Mittelfristiges Ziel ist die schrittweise Aufstockung zur hauptberuflichen Selbständigkeit ab 2028.",
+    "key-figures": {
+      "Kapitalbedarf": 4000,
+      "Eigenmittel": 3000,
+      "Fremdkapitalbedarf": 1000,
+      "Break-even-Umsatz (p. a.)": 7150,
+      "Geplante Stunden (Jahr 2)": 350,
+      "Start der Gründung": "Juli 2026"
+    },
+    "chances": [
+      "Kleine Unternehmen, Vereine und Solo-Selbstständige brauchen bezahlbare, gepflegte Websites – ohne Agentur-Budgets.",
+      "Abend- und Wochenend-Slots passen zur Verfügbarkeit der Zielgruppe und schaffen einen echten Servicemehrwert.",
+      "Wiederkehrende Umsätze durch monatliche Wartungsverträge glätten die nebenberufliche Auslastung.",
+      "Das Angestellteneinkommen sichert die Lebenshaltung – das unternehmerische Risiko bleibt kalkulierbar klein."
+    ],
+    "risks": [
+      "Begrenzte Kapazität neben der Anstellung (max. 15 Stunden pro Woche); abgemildert durch konsequente Auftragsplanung und klare Reaktionszeiten.",
+      "Interessenkonflikt mit dem Arbeitgeber; abgemildert durch klare Abgrenzung des Leistungsspektrums und Information des Arbeitgebers.",
+      "Wachstum im Nebenerwerb hat eine natürliche Grenze; abgemildert durch Subunternehmer für Lastspitzen und den geprüften Wechsel in die Hauptberuflichkeit ab 2028."
+    ]
+  },
+  "motivation": {
+    "text": "Nach sechs Jahren Anstellung als Webdesigner in einer Agentur möchte ich das gelernte Handwerk selbstständig auf eigene Rechnung anbieten – zunächst nebenberuflich, mit geringem finanziellen Risiko und ohne die Existenz der Familie zu gefährden. Die Selbstständigkeit im Nebenerwerb ist für mich der realistische erste Schritt: Ich kann Kunden gewinnen, Abläufe testen und Preise kalibrieren, bevor ich den Sprung in die Vollzeit-Selbständigkeit wage.",
+    "bullets": [
+      "Persönliche Stärken: Zuverlässigkeit, gestalterisches Gespür, lösungsorientierte Kundenkommunikation.",
+      "Bewusster Start im Nebenerwerb: Existenzsicherung durch die Anstellung, Lernphase mit geringem Druck.",
+      "Klares Ziel: schrittweiser Ausbau bis zur tragfähigen hauptberuflichen Selbständigkeit ab 2028."
+    ]
+  },
+  "business-idea": {
+    "text": "Angeboten werden Konzeption, Design und technische Umsetzung von Websites sowie deren laufende Pflege – speziell für kleine Unternehmen, Vereine und Solo-Selbstständige, die eine professionelle Webpräsenz ohne Agentur-Budget suchen. Feste Wartungspakete sorgen für planbare, wiederkehrende Umsätze; moderne Baukästen und CMS-Vorlagen halten den Aufwand kalkulierbar.",
+    "bullets": [
+      "Problemlösung: Baukasten-Websites wirken oft unprofessionell; Agenturprojekte sind für kleine Budgets überdimensioniert.",
+      "Kundennutzen: eine gepflegte, schnelle Website mit klarer Ansprechperson – zu festen, transparenten Preisen.",
+      "Abgrenzung: bewusste Konzentration auf kleine Projekte mit kurzen Abstimmungswegen statt Big-Brand-Pitches."
+    ],
+    "table": {
+      "header": ["Leistung", "Beschreibung", "Preis (netto)"],
+      "rows": [
+        ["Webdesign und Umsetzung", "Konzept, Design und technische Umsetzung von Websites (CMS)", "65 €/Stunde"],
+        ["Konzeption und Wireframing", "Struktur, Nutzerführung und redaktionelles Konzept", "75 €/Stunde"],
+        ["Pflege und Wartung", "Monatliche Pflege, Updates und kleine Änderungen", "ab 120 €/Monat"]
+      ]
+    }
+  },
+  "founders": {
+    "team": [
+      {
+        "name": "Max Beispiel",
+        "role": "Inhaber (nebenberuflich) – Design, Umsetzung, Kundenbetreuung",
+        "background": "Ausbildung zum Mediengestalter Digital & Print; sechs Jahre als angestellter Webdesigner in einer Design-Agentur, davon vier Jahre mit direkter Kundenbetreuung und Projektabwicklung.",
+        "qualifications": "Zertifizierungen für verbreitete CMS-Systeme und Bildbearbeitung; IHK-Gründungsseminar und Beratungsgespräch mit einer Steuerberatung sind eingeplant."
+      }
+    ],
+    "commercial-skills": "Kaufmännische Grundkenntnisse durch Kostenvoranschläge und Projektabwicklung in der Agentur; kaufmännische Aufgaben (Buchhaltung, Steuern) werden an eine Steuerberatung delegiert. Feste Zeitfenster (zwei Abendslots und Samstagvormittag) sichern die Vereinbarkeit mit der Anstellung.",
+    "industry-experience": "Sechs Jahre Webdesign und CMS-Umsetzung in einer Agentur, davon vier Jahre mit direktem Kundenkontakt, Kalkulation und Übergabe."
+  },
+  "market": {
+    "text": "Zielgruppe sind kleine Unternehmen (1–20 Beschäftigte), Vereine und Solo-Selbstständige in der Region Stuttgart, die eine professionelle Webpräsenz suchen oder ihre bestehende Website modernisieren und pflegen lassen wollen.",
+    "bullets": [
+      "Erreichbarkeit: persönliches Netzwerk, Empfehlungen, Google-Profil und IHK-Anbieterverzeichnis.",
+      "Erste Kundenkontakte: zwei Pilotprojekte zugesagt (Physiopraxis, Handwerksbetrieb), Gespräche mit drei weiteren Interessenten.",
+      "Bedarf: viele kleine Betriebe haben veraltete Websites; Wartung und Aktualität sind dauerhafte Bedürfnisse.",
+      "Risikobegrenzung: kein Kunde soll mehr als 25 % des Jahresumsatzes ausmachen."
+    ]
+  },
+  "competition": {
+    "text": "Der Wettbewerb gliedert sich in Website-Baukästen, regionale Full-Service-Agenturen und Freelancer-Plattformen. Für kleine Budgets mit persönlicher, regionaler Betreuung gibt es kaum spezialisierte Angebote.",
+    "table": {
+      "header": ["Wettbewerber", "Stärken", "Schwächen", "Unsere Antwort"],
+      "rows": [
+        ["Website-Baukästen", "günstig, schnell eingerichtet", "unprofessionelle Optik, kein Support, Zeitfresser", "fertiges, gepflegtes Ergebnis ohne Einarbeitungsaufwand"],
+        ["Regionale Agenturen", "Full-Service, Referenzen", "hohe Tagessätze, Mindestbudgets", "schlanke Kostenstruktur, Einstieg ab kleinem Budget"],
+        ["Plattform-Freelancer", "flexibel, schnell verfügbar", "unpersönlich, wechselnde Ansprechpartner", "feste Ansprechperson, Wartungsverträge mit Reaktionszeiten"]
+      ]
+    },
+    "bullets": [
+      "Wettbewerbsvorteil: Agenturqualität zu Nebenerwerbs-Kostenstruktur, erreichbar genau dann, wenn kleine Unternehmen Zeit haben – abends und am Wochenende.",
+      "Nachhaltigkeit des Vorteils: langfristige Wartungsverträge und persönliche Bekanntheit in der Region sind schwer kopierbar.",
+      "Branchenübliche Preislage: erfahrene Webdesigner im Freelance-Bereich erzielen typischerweise Stundensätze zwischen 55 € und 90 €."
+    ]
+  },
+  "location": {
+    "text": "Als Nebenerwerbsgründung ohne Kundenverkehr ist kein klassischer Gewerbestandort erforderlich. Geprüft werden drei Arbeitsmodelle: Homeoffice, eine Coworking-Tagesfläche für Kundentermine und eine Teilzeitfläche in einer Bürogemeinschaft. Bewertet werden Kosten, fachlicher Austausch, Kundentermine vor Ort sowie Konzentration und Arbeitsklima in den Abendslots.",
+    "matrix": {
+      "options": ["Homeoffice", "Coworking", "Bürogemeinschaft"],
+      "factors": [
+        { "factor": "Kosten", "weight": 9, "ratings": [5, 3, 3] },
+        { "factor": "Fachlicher Austausch", "weight": 6, "ratings": [2, 5, 4] },
+        { "factor": "Kundentermine vor Ort", "weight": 5, "ratings": [3, 4, 4] },
+        { "factor": "Konzentration und Arbeitsklima", "weight": 7, "ratings": [5, 3, 4] }
+      ]
+    }
+  },
+  "marketing": {
+    "text": "Kalkuliert wird ein Misch-Stundensatz von 65 € – oberhalb der Baukasten-Preise, aber deutlich unterhalb der Tagessätze regionaler Agenturen. Wegen der Kleinunternehmerregelung werden alle Preise als Nettopreise ohne Umsatzsteuer ausgewiesen. Preisnachlässe sind nur bei Jahres-Wartungsverträgen geplant (5 %).",
+    "table": {
+      "header": ["Maßnahme", "Beschreibung", "Budget p. a."],
+      "rows": [
+        ["Portfolio-Website", "Eigene Website mit Referenzen und Fallbeispielen", "400 € (Hosting, Domain)"],
+        ["Social Media und Portfolios", "LinkedIn und Design-Portfolios, zwei Beiträge pro Monat", "300 € (Tools)"],
+        ["Google-Profil und IHK-Verzeichnis", "Lokale Auffindbarkeit und Eintrag im Anbieterverzeichnis", "200 €"],
+        ["Empfehlungsmarketing", "Vergütung für vermittelte Projekte (10 % des Auftragswerts)", "erfolgsabhängig"]
+      ]
+    },
+    "bullets": [
+      "Vertriebskanäle: berufliches und privates Netzwerk (kollisionsfrei zum Arbeitgeber), Empfehlungen, Vereine und regionale KMU.",
+      "Zusatzleistungen: kostenloses Kurz-Erstgespräch mit grober Aufwandseinschätzung."
+    ]
+  },
+  "operations": {
+    "text": "Die Auftragsabwicklung folgt einem standardisierten Ablauf: Erstgespräch (abends oder per Video), schriftliches Angebot mit Aufwandsschätzung, Umsetzung in festen Abendslots und am Samstagvormittag, Abnahme und Übergabe, optionaler Wartungsvertrag. Design, Umsetzung und Abrechnung erfolgen in Alleinarbeit; kaufmännische Aufgaben sind delegiert.",
+    "bullets": [
+      "Ressourcen: eigener Notebook-Arbeitsplatz im Homeoffice, Design-Software, Coworking-Tagesfläche für Kundentermine.",
+      "Kapazität: feste Abendslots (Dienstag und Donnerstag) plus Samstagvormittag, maximal 15 fakturierbare Stunden pro Woche.",
+      "Zahlungsbedingungen: Rechnung mit 14 Tagen Zahlungsziel, 30 % Anzahlung bei Projekten ab 3.000 €.",
+      "Abgrenzung: keine Aufträge aus dem Tätigkeitsfeld des Arbeitgebers; konkurrierende Kunden werden abgelehnt.",
+      "Weiterentwicklung: ab Jahr 2 Aufbau eines Subunternehmer-Netzwerks für Lastspitzen."
+    ]
+  },
+  "partners": {
+    "text": "Gestartet wird mit zwei verbindlich zugesagten Pilotkunden sowie mit Partnern für kaufmännische Dienstleistungen und Auslastungsspitzen. Die Kontakte bestehen; Rahmenvereinbarungen werden nach der Gewerbeanmeldung unterzeichnet.",
+    "bullets": [
+      "Steuerberatung Muster & Kollegen – laufende Buchhaltung und Jahresabschluss",
+      "Coworking Nord GmbH – Tagesflächen und Besprechungsraum für Kundentermine",
+      "Frontend-Freelancer (ehemaliger Kollege) – Subunternehmer für Lastspitzen und Spezialthemen"
+    ]
+  },
+  "legal-form": {
+    "text": "Die Tätigkeit wird als Kleingewerbe mit Kleinunternehmerregelung nach § 19 UStG angemeldet: Bei einem geplanten Vorjahresumsatz unter 25.000 € (und unter 100.000 € im laufenden Jahr) wird keine Umsatzsteuer ausgewiesen, dafür entfällt der Vorsteuerabzug – bei dieser Kostenstruktur der einfachere und günstigere Weg. Es gilt die persönliche Haftung; dem begegnet eine Berufshaftpflichtversicherung ab dem ersten Projekt. Die Nebentätigkeit ist arbeitsvertraglich zulässig, der Arbeitgeber ist informiert; das Leistungsspektrum grenzt sich klar vom Tätigkeitsfeld des Arbeitgebers ab. Eine Rechtsformänderung sowie der Wechsel zur regulären Umsatzbesteuerung werden bei der geprüften Aufstockung zur Hauptberuflichkeit ab 2028 neu bewertet."
+  },
+  "outlook": {
+    "text": "Ziel ist zunächst ein tragfähiger, planbarer Nebenerwerb, der Schritt für Schritt wächst; die Aufstockung zur hauptberuflichen Selbständigkeit wird ab 2028 geprüft.",
+    "bullets": [
+      "Jahr 1 (ab Juli 2026): Markteintritt im Nebenerwerb, zwei Pilotprojekte, 150 fakturierbare Stunden, Umsatz 9.750 € (unterjährig).",
+      "Jahr 2: Ausbau auf 350 Stunden und fünf Wartungsverträge, Umsatz 22.750 €, Gewinn vor Steuern rund 14.400 €.",
+      "Jahr 3: 450 fakturierbare Stunden, Umsatz 29.250 €, Gewinn vor Steuern rund 20.400 €; Prüfung der hauptberuflichen Selbständigkeit (inklusive dann möglicher Gründungszuschuss nach § 93 SGB III).",
+      "Langfristig: bei Erreichen der Kapazitätsgrenze im Nebenerwerb Wechsel in die Vollzeit-Selbständigkeit mit erweitertem Leistungsspektrum."
+    ]
+  },
+  "financing": {
+    "text": "Der Kapitalbedarf ist mit 4.000 € gering: Auf Geschäftsräume und Personal wird verzichtet, die Investitionen beschränken sich auf Ausstattung und Gründungskosten. Die Eigenmittelquote von 75 % (3.000 € von 4.000 €) liegt deutlich über den von Hausbanken üblicherweise geforderten 15 %; die Restfinanzierung erfolgt über ein zinsloses Privatdarlehen (Tilgung 2027). Die private Lebenshaltung (27.000 € im ersten Jahr) ist vollständig durch das Netto-Gehalt aus der Anstellung (34.800 € p. a.) abgesichert – private Entnahmen aus dem Geschäftsbetrieb sind in der Aufbauphase nicht erforderlich.",
+    "capital-requirements": {
+      "Anlagevermögen": {
+        "Notebook (professionell, refurbished)": 1200,
+        "Monitor und Dockingstation": 400,
+        "Design-Software (Jahreslizenzen)": 600,
+        "Homeoffice-Einrichtung (Tisch, Stuhl, Licht)": 500
+      },
+      "Gründungskosten": {
+        "Gewerbeanmeldung (Kleingewerbe)": 60,
+        "Gründungsberatung (IHK, Steuerberater)": 440
+      },
+      "Betriebsmittel": {
+        "Liquiditätsreserve (aus Liquiditätsplanung)": 800
+      }
+    },
+    "financing-plan": {
+      "equity": {
+        "Angespartes Gehalt": 3000
+      },
+      "debt": {
+        "Privatdarlehen (Familie, zinsfrei)": 1000
+      }
+    },
+    "funding": {
+      "bullets": [
+        "Kein Gründungszuschuss nach § 93 SGB III: Der Zuschuss setzt die beabsichtigte hauptberufliche Selbständigkeit voraus; die Existenz wird hier bewusst nebenberuflich über das Angestellteneinkommen gesichert.",
+        "KfW ERP-Gründerkredit StartGeld als Rückfalloption – auch nebenberufliche Gründungen sind antragsberechtigt, falls sich der Finanzierungsbedarf erhöht.",
+        "Kostenlose Gründungsberatung der IHK; förderfähige Beratung für kleine Unternehmen (BMWK-Programm) für Steuer- und Rechtsfragen eingeplant."
+      ]
+    }
+  },
+  "profitability": {
+    "text": "Die Ertragsvorschau ist konservativ kalkuliert: Für das erste, unterjährige Geschäftsjahr (Gründung im Juli 2026) sind 150 fakturierbare Stunden angesetzt, im zweiten Jahr 350 und im dritten Jahr 450 Stunden – neben einer Vollzeit-Anstellung realistisch über feste Abendslots und den Samstagvormittag. Kranken-, Pflege- und Rentenversicherung laufen über die sozialversicherungspflichtige Anstellung; die Einkommensteuer ist in den Gewinnzeilen noch nicht abgezogen.",
+    "planned-table": {
+      "years": ["2026", "2027", "2028"],
+      "rows": [
+        ["Umsatzerlöse", 9750, 22750, 29250],
+        ["- Variable Projektkosten", 750, 1750, 2250],
+        ["= Deckungsbeitrag", 9000, 21000, 27000],
+        ["- Fixkosten (Software, Versicherungen, Werbung, Buchhaltung)", 3300, 6600, 6600],
+        ["= Gewinn vor Steuern", 5700, 14400, 20400]
+      ]
+    },
+    "break-even": {
+      "fixed-costs": 6600,
+      "price-per-unit": 65,
+      "variable-cost-per-unit": 5,
+      "note": "Die betrieblichen Fixkosten von 6.600 € je Jahr sind über die Wartungsverträge und die Stundenkalkulation gedeckt. Bei 60 € Deckungsbeitrag je Stunde liegt die Gewinnschwelle bei 110 fakturierbaren Stunden je Jahr (7.150 € Umsatz); geplant sind 350 Stunden im zweiten und 450 Stunden im dritten Geschäftsjahr. Private Lebenshaltungskosten sind über das Angestellteneinkommen gedeckt und gehen nicht in den Break-even ein."
+    }
+  },
+  "liquidity-plan": {
+    "months": ["Jul", "Aug", "Sep", "Okt", "Nov", "Dez", "Jan", "Feb", "Mär", "Apr", "Mai", "Jun"],
+    "opening-balance": 3500,
+    "einnahmen": [
+      { "label": "Umsatzerlöse", "values": [0, 325, 650, 975, 1300, 975, 1625, 1950, 2275, 2925, 3575, 2925] },
+      { "label": "Privatdarlehen (Familie, zinsfrei)", "values": [1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] }
+    ],
+    "ausgaben": [
+      { "label": "Investitionen (Ausstattung, Gründungskosten)", "values": [3200, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0] },
+      { "label": "Fixkosten (Software, Versicherungen, Werbung, Buchhaltung)", "values": [550, 550, 550, 550, 550, 550, 550, 550, 550, 550, 550, 550] },
+      { "label": "Variable Projektkosten", "values": [0, 25, 50, 75, 100, 75, 125, 150, 175, 225, 275, 225] }
+    ]
+  },
+  "private-costs": {
+    "years": ["2026", "2027", "2028"],
+    "rows": [
+      ["Private Miete inkl. Nebenkosten", 8400, 8400, 8400],
+      ["Lebensunterhalt", 12600, 13000, 13400],
+      ["Urlaub, Freizeit und Rücklagen", 6000, 6000, 6000],
+      ["Tilgung Privatdarlehen (privat)", 0, 1000, 0]
+    ]
+  },
+  "appendix": {
+    "bullets": [
+      "Lebenslauf und Zertifikatsnachweise (CMS-Systeme, Bildbearbeitung)",
+      "Nachweis Eigenmittel (Kontoauszüge)",
+      "Arbeitsvertrag und aktuelle Netto-Abrechnung (Existenzsicherung im Nebenerwerb)",
+      "Information des Arbeitgebers über die Nebentätigkeit",
+      "Zusagen der Pilotkunden (E-Mail-Korrespondenz)",
+      "Angebote für Notebook, Monitor, Software und Homeoffice-Einrichtung",
+      "Protokoll der IHK-Gründungsberatung",
+      "Infoblatt KfW ERP-Gründerkredit StartGeld"
+    ]
+  }
+}

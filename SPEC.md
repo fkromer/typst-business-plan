@@ -33,10 +33,34 @@ usually helps in improving the quality of generated results.
 - RS-1: The document structure proposed by
   [ihk.de](https://www.ihk.de/blueprint/servlet/resource/blob/1278838/8cf6919421bff5ddcf136c6b0e929bca/businessplan-checklisten-beschreibbar--data.pdf)
   MUST be considered.
-- RS-2: The structure of proposals referenced in RS-0 and RS-1 MUST be analyzed.
+- RS-2: The structure of proposals referenced in RS-0 to RS-9 MUST be analyzed.
   The structures MUST be merged, the user MUST be notified about potential
   structural conflicts and the user MUST be asked for confirmation
   before applying any structure related code changes.
+- RS-3: The requirements of the fachkundige Stellungnahme according to
+  [§ 93 SGB III](https://www.gesetze-im-internet.de/sgb_3/__93.html)
+  (Gründungszuschuss, Agentur für Arbeit) MUST be considered for freelancer
+  and solo self-employed business plans.
+- RS-4: The document structure proposed by
+  [KfW ERP-Gründerkredit – StartGeld > Formulare und Downloads](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/)
+  MUST be considered for company business plans.
+- RS-5: The document structure proposed by
+  [KfW ERP-Förderkredit Gründung und Nachfolge](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Gr%C3%BCndung-und-Nachfolge-(077)/)
+  MUST be considered for company business plans.
+- RS-6: The document structure proposed by
+  [KfW ERP-Förderkredit KMU](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-(365-366)/)
+  MUST be considered for company business plans.
+- RS-7: The document structure proposed by
+  [KfW KfW-Förderkredit großer Mittelstand](https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/KfW-F%C3%B6rderkredit-gro%C3%9Fer-Mittelstand-(375-376)/)
+  MUST be considered for company business plans.
+- RS-8: The document structure proposed by the
+  [Bundesministerium für Wirtschaft und Energie (BMWE) existenzgruendungsportal.de > Mediathek > Checklisten und Übersichten: Businessplan](https://www.existenzgruendungsportal.de/SiteGlobals/Forms/Suche/Checklisten/Checklistensuche_Formular.html?resourceId=3c8542a1-1019-4545-8da3-9ec92fbca742&input_=6bbd750a-df1d-47dc-8847-2a27682bb88e&pageLocale=de&templateQueryString=&selectSort=&selectSort.GROUP=1&searchFolder=Businessplan&searchFolder.GROUP=1#form-3c8542a1-1019-4545-8da3-9ec92fbca742)
+  MUST be considered for company business plans.
+- RS-9: The document structure proposed by
+  [gruenderplattform.de > businessplan-leitfaden-gruenderplattform.de_2023.pdf](https://cdn.gruenderplattform.de/gp.kettufy.io/documents/gruenderplattform.de/businessplan-leitfaden-gruenderplattform.de_2023.pdf)
+  MUST be considered for business plans. (Note only: The file is referenced by
+  [Bundesministerium für Wirtschaft und Energie (BMWE) existenzgruendungsportal.de > So geht's > Businessplan erstellen](https://www.existenzgruendungsportal.de/Navigation/DE/So-gehts/Businessplan/businessplan)
+  .)
 
 ### Data model
 
@@ -67,6 +91,24 @@ usually helps in improving the quality of generated results.
 - RD-7: The locale enumeration defined in RD-5 MUST be defined in the JSON
   schema (relates to RD-0). Any change to the enumeration MUST be confirmed
   by the user before it is applied to the JSON schema.
+- RD-8: The data schema MUST distinguish business plan types — company
+  (`company`), full-time freelancer / solo self-employed (`freelancer-full-time`)
+  and part-time (nebenberuflich) freelancer (`freelancer-part-time`) — via a
+  `meta.plan-type` property. The set of required (mandatory) top-level
+  properties MUST differ per plan type:
+  - `company` business plans MUST require the full section set (relates to
+    RS-4, RS-5, RS-6, RS-7 and RS-8),
+  - `freelancer-full-time` business plans MUST additionally require the
+    sections of the fachkundige Stellungnahme (relates to RS-3) and MUST treat
+    `partners` as optional,
+  - `freelancer-part-time` business plans MUST treat `location`, `operations`
+    and `partners` as optional.
+  The plan type SHOULD default to `company` when `meta.plan-type` is absent
+  so that data files written for schema version 0.1.0 remain valid under
+  0.2.0. Any change to the plan-type enumeration or to the per-type required
+  sets MUST be confirmed by the user before it is applied to the JSON schema.
+  The requirements of RD-8 MUST be defined in the JSON schema
+  `template/business-plan-0.2.0.schema.json` (relates to RD-0).
 
 ### Content
 
@@ -78,10 +120,16 @@ usually helps in improving the quality of generated results.
   RD-0.
 - RC-2: The JSON based data loading MUST support the JSON schema version defined
   in RD-2.
-- RC-3: The English example data file `template/data_en.json` MUST be compliant
+- RC-3: The English example data file `template/data_company_en.json` MUST be compliant
   with the JSON schema defined in `template/business-plan-0.1.0.schema.json`.
-- RC-4: The German example data file `template/data_de.json` MUST be compliant
+- RC-4: The German example data file `template/data_company_de.json` MUST be compliant
   with the JSON schema defined in `template/business-plan-0.1.0.schema.json`.
+- RC-5: The full-time freelancer example data file
+  `template/data_freelancer_full-time.json` MUST be compliant with the JSON
+  schema defined in `template/business-plan-0.1.0.schema.json`.
+- RC-6: The part-time freelancer example data file
+  `template/data_freelancer_part-time.json` MUST be compliant with the JSON
+  schema defined in `template/business-plan-0.1.0.schema.json`.
 
 ### Layout
 
@@ -90,7 +138,7 @@ usually helps in improving the quality of generated results.
 - RL-1: Layouts of
   [typst universe (kind=templates, category=office+cv+thesis+report+book+layout)](https://typst.app/universe/search/?kind=templates&category=office+cv+thesis+report+book+layout)
   SHOULD be considered.
-- RL-2: The layouts of references related to RS-0 and RS-1 MUST be analyzed.
+- RL-2: The layouts of references related to RS-0 to RS-9 MUST be analyzed.
   The layout MUST be merged, the user MUST be notified about potential
   layout conflicts and the user MUST be asked for confirmation
   before applying any layout related code changes.
@@ -137,14 +185,24 @@ integration with the locale data defined in the data model (RD-5 to RD-7).
 
 ## Example
 
-- RE-0: An English example data file `template/data_en.json` MUST be generated
+- RE-0: An English example data file `template/data_company_en.json` MUST be generated
   consistent with RC-3.
-- RE-1: A German example data file `template/data_de.json` MUST be generated
+- RE-1: A German example data file `template/data_company_de.json` MUST be generated
   consistent with RC-4 and consistent with the English baseline RE-0.
 - RE-2: A pdf export for the English example data file MUST be generated as
-  `template/main_en.pdf`.
+  `template/company_en.pdf`.
 - RE-3: A pdf export for the German example data file MUST be generated as
-  `template/main_de.pdf`.
+  `template/company_de.pdf`.
+- RE-4: A German example data file for full-time freelancer and solo
+  self-employed business plans `template/data_freelancer_full-time.json` MUST
+  be generated consistent with RC-5 and taking RS-3 into account.
+- RE-5: A pdf export for the full-time freelancer example data file (RE-4)
+  MUST be generated as `template/freelancer_full-time.pdf`.
+- RE-6: A German example data file for part-time (nebenberuflich)
+  self-employed business plans `template/data_freelancer_part-time.json` MUST
+  be generated consistent with RC-6.
+- RE-7: A pdf export for the part-time freelancer example data file (RE-6)
+  MUST be generated as `template/freelancer_part-time.pdf`.
 
 ## Tooling
 
@@ -154,15 +212,16 @@ integration with the locale data defined in the data model (RD-5 to RD-7).
 - RT-2: [typstyle](https://github.com/typstyle-rs/typstyle) MUST be used for formatting.
 - RT-3: [jsonschema-cli](https://github.com/Stranger6667/jsonschema-rs)
   (Rust CLI of the `jsonschema` crate) MUST be used for the validation of the
-  JSON data files (see RC-3 and RC-4) against the JSON schema defined in
-  `template/business-plan-0.1.0.schema.json`.
+  JSON data files (see RC-3, RC-4, RC-5 and RC-6) against the JSON schema
+  defined in `template/business-plan-0.1.0.schema.json`.
 - RT-4: The consistency of this specification MUST be validated using a LLM.
   In case of inconsistencies the user must be notified and confirm the
   resolution of inconsistencies.
 - RT-5: [pdftotext](https://poppler.freedesktop.org/) (Poppler command line
   tool, e.g. from the `poppler-utils` package) MUST be used to verify the
-  data mapping between example data files (defined in RE-0 and RE-1) and the
-  corresponding, generated PDF output files (defined in RE-2 and RE-3).
+  data mapping between example data files (defined in RE-0, RE-1, RE-4 and
+  RE-6) and the corresponding, generated PDF output files (defined in RE-2,
+  RE-3, RE-5 and RE-7).
 - RT-6: Traceability between this specification and the implementing
   artifacts MUST be maintained in a traceability matrix `TRACEABILITY.md` at
   the repository root. Each requirement defined in this specification MUST be
@@ -203,3 +262,11 @@ integration with the locale data defined in the data model (RD-5 to RD-7).
 - RCI-7: The GitHub Release (RCI-6) MUST attach the example PDF exports as
   release assets: the English and German example PDFs of RE-2 and RE-3 and
   their PDF/A-3b + PDF/UA-1 variants (RF-3, RF-4).
+- RCI-8: The full-time freelancer example pdf (related to RE-5) MUST be
+  uploaded as artifact if a commit is tagged.
+- RCI-9: The GitHub Release (RCI-6) MUST also attach the full-time freelancer
+  example PDF of RE-5 and its PDF/A-3b + PDF/UA-1 variant (RF-3, RF-4).
+- RCI-10: The part-time freelancer example pdf (related to RE-7) MUST be
+  uploaded as artifact if a commit is tagged.
+- RCI-11: The GitHub Release (RCI-6) MUST also attach the part-time freelancer
+  example PDF of RE-7 and its PDF/A-3b + PDF/UA-1 variant (RF-3, RF-4).

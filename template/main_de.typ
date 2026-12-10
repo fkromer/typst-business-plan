@@ -6,6 +6,6 @@
 #import "../lib.typ": business-plan, plan-sections
 
 // JSON-based data loading (RC-0, RC-1, RC-2).
-#let data = json("data_de.json")
+#let data = json("data_company_de.json")
 
 #business-plan(data, plan-sections(data))

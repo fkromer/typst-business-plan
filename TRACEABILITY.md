@@ -24,6 +24,13 @@ relevant implementation. Line numbers may shift as code evolves.
 | RS-0 | Consider wir-gruenden-in-deutschland.de structure | — | 🤝 process | Analysis performed during template design; documented in [README.md](README.md) |
 | RS-1 | Consider ihk.de structure | — | 🤝 process | Analysis performed during template design; documented in [README.md](README.md) |
 | RS-2 | Merge structures, notify + confirm with user | — | 🤝 process | Agent workflow rule; no code artifact |
+| RS-3 | Consider fachkundige Stellungnahme / § 93 SGB III structure (freelancer/solo plans) | — | 🤝 process | Analysis requirement; applied when designing freelancer-oriented sections |
+| RS-4 | Consider KfW ERP-Gründerkredit StartGeld structure (company plans) | — | 🤝 process | Analysis requirement |
+| RS-5 | Consider KfW ERP-Förderkredit Gründung und Nachfolge structure (company plans) | — | 🤝 process | Analysis requirement |
+| RS-6 | Consider KfW ERP-Förderkredit KMU structure (company plans) | — | 🤝 process | Analysis requirement |
+| RS-7 | Consider KfW Förderkredit großer Mittelstand structure (company plans) | — | 🤝 process | Analysis requirement |
+| RS-8 | Consider BMWE existenzgruendungsportal.de businessplan checklist structure (company plans) | — | 🤝 process | Analysis requirement |
+| RS-9 | Consider gruenderplattform.de businessplan guide structure (all plans) | — | 🤝 process | Analysis requirement |
 
 ## Data model (RD)
 
@@ -37,6 +44,7 @@ relevant implementation. Line numbers may shift as code evolves.
 | RD-5 | `meta.locale` BCP-47 enumeration, European regions | [lib.typ#L7](lib.typ#L7), [template/business-plan-0.1.0.schema.json#L38](template/business-plan-0.1.0.schema.json#L38) | ✅ covered | "SPEC.md RD-5 to RD-7"; locale `enum` in schema |
 | RD-6 | `en-US` considered for translation | [lib.typ#L149](lib.typ#L149), [template/business-plan-0.1.0.schema.json#L40](template/business-plan-0.1.0.schema.json#L40) | ✅ covered | `en-US` present in schema enum; fall-back logic in `_translation` |
 | RD-7 | Locale enumeration defined in schema, user-confirmed changes | [lib.typ#L7](lib.typ#L7), [template/business-plan-0.1.0.schema.json#L38](template/business-plan-0.1.0.schema.json#L38) | ✅ covered | `lib.typ:7` references RD-7 |
+| RD-8 | Plan types with per-type required property sets | [template/business-plan-0.2.0.schema.json#L5](template/business-plan-0.2.0.schema.json#L5), [template/business-plan-0.2.0.schema.json#L125](template/business-plan-0.2.0.schema.json#L125) | ✅ covered | `meta.plan-type` enum + `allOf`/`if`/`then` conditional requirements in schema 0.2.0; description references RD-8 |
 
 ## Content (RC)
 
@@ -45,8 +53,10 @@ relevant implementation. Line numbers may shift as code evolves.
 | RC-0 | JSON-based data loading | [lib.typ#L3](lib.typ#L3), [template/main_en.typ#L8](template/main_en.typ#L8), [template/main_de.typ#L8](template/main_de.typ#L8) | ✅ covered | `json()` loading annotated with RC-0, RC-1, RC-2 |
 | RC-1 | Loading uses schema of RD-0 | [template/business-plan-0.1.0.schema.json](template/business-plan-0.1.0.schema.json) | ✅ covered | Schema is referenced by CI validation |
 | RC-2 | Supports JSON Schema 2020-12 (RD-2) | [template/business-plan-0.1.0.schema.json#L2](template/business-plan-0.1.0.schema.json#L2) | ✅ covered | Same as RD-2 |
-| RC-3 | `data_en.json` schema-compliant | [.github/workflows/ci.yml#L47](.github/workflows/ci.yml#L47), [template/data_en.json](template/data_en.json) | ✅ covered | "Validate english example data (RC-3)" job step |
-| RC-4 | `data_de.json` schema-compliant | [.github/workflows/ci.yml#L52](.github/workflows/ci.yml#L52), [template/data_de.json](template/data_de.json) | ✅ covered | "Validate german example data (RC-4)" job step |
+| RC-3 | `data_company_en.json` schema-compliant | [.github/workflows/ci.yml#L49](.github/workflows/ci.yml#L49), [template/data_company_en.json](template/data_company_en.json) | ✅ covered | "Validate english example data (RC-3)" job step |
+| RC-4 | `data_company_de.json` schema-compliant | [.github/workflows/ci.yml#L54](.github/workflows/ci.yml#L54), [template/data_company_de.json](template/data_company_de.json) | ✅ covered | "Validate german example data (RC-4)" job step |
+| RC-5 | `data_freelancer_full-time.json` schema-compliant | [.github/workflows/ci.yml#L59](.github/workflows/ci.yml#L59), [template/data_freelancer_full-time.json](template/data_freelancer_full-time.json) | ✅ covered | "Validate full-time freelancer example data (RC-5)" job step |
+| RC-6 | `data_freelancer_part-time.json` schema-compliant | [.github/workflows/ci.yml#L64](.github/workflows/ci.yml#L64), [template/data_freelancer_part-time.json](template/data_freelancer_part-time.json) | ✅ covered | "Validate part-time freelancer example data (RC-6)" job step |
 
 ## Layout (RL)
 
@@ -61,10 +71,10 @@ relevant implementation. Line numbers may shift as code evolves.
 | ID | Requirement (summary) | Artifact(s) | Status | Notes |
 |------|----------------------|-------------|--------|-------|
 | RF-0 | Use typst/packages as reference | — | 🤝 process | Research reference |
-| RF-1 | PDF export support | [.github/workflows/ci.yml#L71](.github/workflows/ci.yml#L71) | ✅ covered | `typst compile` steps (PDF 2.0 and PDF/A+UA) |
-| RF-2 | PDF version 2.0 | [.github/workflows/ci.yml#L71](.github/workflows/ci.yml#L71), [.github/workflows/ci.yml#L90](.github/workflows/ci.yml#L90) | ✅ covered | "Compile (PDF 2.0)" + `%PDF-2.0` header check |
-| RF-3 | PDF/UA support | [.github/workflows/ci.yml#L82](.github/workflows/ci.yml#L82) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
-| RF-4 | PDF/A support | [.github/workflows/ci.yml#L82](.github/workflows/ci.yml#L82) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
+| RF-1 | PDF export support | [.github/workflows/ci.yml#L86](.github/workflows/ci.yml#L86) | ✅ covered | `typst compile` steps (PDF 2.0 and PDF/A+UA) |
+| RF-2 | PDF version 2.0 | [.github/workflows/ci.yml#L86](.github/workflows/ci.yml#L86), [.github/workflows/ci.yml#L105](.github/workflows/ci.yml#L105) | ✅ covered | "Compile (PDF 2.0)" + `%PDF-2.0` header check |
+| RF-3 | PDF/UA support | [.github/workflows/ci.yml#L96](.github/workflows/ci.yml#L96) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
+| RF-4 | PDF/A support | [.github/workflows/ci.yml#L96](.github/workflows/ci.yml#L96) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
 
 ## Internationalization (RI)
 
@@ -79,21 +89,25 @@ relevant implementation. Line numbers may shift as code evolves.
 
 | ID | Requirement (summary) | Artifact(s) | Status | Notes |
 |------|----------------------|-------------|--------|-------|
-| RE-0 | English example data file | [template/data_en.json](template/data_en.json) | 🔎 verified | Validated as RC-3 in CI (data files cannot carry annotations: top-level `additionalProperties: false`) |
-| RE-1 | German example data file | [template/data_de.json](template/data_de.json) | 🔎 verified | Validated as RC-4 in CI (same as RE-0) |
-| RE-2 | English PDF export | [template/main_en.pdf](template/main_en.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L74) |
-| RE-3 | German PDF export | [template/main_de.pdf](template/main_de.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L74) |
+| RE-0 | English example data file | [template/data_company_en.json](template/data_company_en.json) | 🔎 verified | Validated as RC-3 in CI (data files cannot carry annotations: top-level `additionalProperties: false`) |
+| RE-1 | German example data file | [template/data_company_de.json](template/data_company_de.json) | 🔎 verified | Validated as RC-4 in CI (same as RE-0) |
+| RE-2 | English PDF export | [template/company_en.pdf](template/company_en.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L86) |
+| RE-3 | German PDF export | [template/company_de.pdf](template/company_de.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L86) |
+| RE-4 | Full-time freelancer example data file (RS-3) | [template/data_freelancer_full-time.json](template/data_freelancer_full-time.json) | 🔎 verified | Validated as RC-5 in CI (data files cannot carry annotations: top-level `additionalProperties: false`) |
+| RE-5 | Full-time freelancer PDF export | [template/freelancer_full-time.pdf](template/freelancer_full-time.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L86) |
+| RE-6 | Part-time (nebenberuflich) freelancer example data file | [template/data_freelancer_part-time.json](template/data_freelancer_part-time.json) | 🔎 verified | Validated as RC-6 in CI (data files cannot carry annotations: top-level `additionalProperties: false`) |
+| RE-7 | Part-time freelancer PDF export | [template/freelancer_part-time.pdf](template/freelancer_part-time.pdf) | 🔎 verified | Generated and validated in CI [build job](.github/workflows/ci.yml#L86) |
 
 ## Tooling (RT)
 
 | ID | Requirement (summary) | Artifact(s) | Status | Notes |
 |------|----------------------|-------------|--------|-------|
-| RT-0 | Typst version 0.15.1 | [typst.toml#L5](typst.toml#L5), [.github/workflows/ci.yml#L68](.github/workflows/ci.yml#L68) | ✅ covered | `compiler = "0.15.1"` annotated (RT-0); pinned `typst-version` in CI (RT-0) |
-| RT-1 | pdf-writer used for PDF generation | [.github/workflows/ci.yml#L72](.github/workflows/ci.yml#L72) | ✅ covered | Comment in "Compile (PDF 2.0)" step |
+| RT-0 | Typst version 0.15.1 | [typst.toml#L5](typst.toml#L5), [.github/workflows/ci.yml#L81](.github/workflows/ci.yml#L81) | ✅ covered | `compiler = "0.15.1"` annotated (RT-0); pinned `typst-version` in CI (RT-0) |
+| RT-1 | pdf-writer used for PDF generation | [.github/workflows/ci.yml#L84](.github/workflows/ci.yml#L84) | ✅ covered | Comment in "Compile (PDF 2.0)" step |
 | RT-2 | typstyle for formatting | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | `typstyle-action@v1.0.1` annotated (RT-2, RCI-3) |
 | RT-3 | jsonschema-cli for data validation | [.github/workflows/ci.yml#L38](.github/workflows/ci.yml#L38) | ✅ covered | Install step annotated (RT-3, RT-7) |
 | RT-4 | Spec consistency validated using an LLM | — | 🤝 process | Manual agent step |
-| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L124](.github/workflows/ci.yml#L124) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/` |
+| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L162](.github/workflows/ci.yml#L162) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/` |
 | RT-6 | Traceability matrix `TRACEABILITY.md`; annotations or classification per requirement; dangling IDs are errors; agent skill for automation | [TRACEABILITY.md](TRACEABILITY.md), [.agents/skills/typst-template-spec-traceability/SKILL.md](.agents/skills/typst-template-spec-traceability/SKILL.md), [scripts/traceability_check.py](.agents/skills/typst-template-spec-traceability/scripts/traceability_check.py) | ✅ covered | Implemented by the `typst-template-spec-traceability` skill and its checker script; this matrix is the RT-6 artifact |
 | RT-7 | Rust-based CLI tools in CI installed from pinned prebuilt release binaries (no `cargo install` in CI) | [.github/workflows/ci.yml#L37](.github/workflows/ci.yml#L37) | ✅ covered | CI comment and install step annotated (RT-3, RT-7); pinned tag `cli-v0.65.0` |
 
@@ -105,25 +119,29 @@ relevant implementation. Line numbers may shift as code evolves.
 | RCI-1 | Workflow stages from RL-0/RL-1 references; no change without confirmation | [.github/workflows/ci.yml#L1](.github/workflows/ci.yml#L1) | 🤝 process | Governance rule; artifact exists and is annotated (RCI-1) |
 | RCI-2 | Merge workflows, notify + confirm | [.github/workflows/ci.yml#L2](.github/workflows/ci.yml#L2) | 🤝 process | Agent workflow rule; annotated in workflow header |
 | RCI-3 | typstyle-action used | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | Same step as RT-2; annotated (RCI-3) |
-| RCI-4 | English PDF artifact on tagged commits | [.github/workflows/ci.yml#L109](.github/workflows/ci.yml#L109) | ✅ covered | "Upload english example PDF artifact (tagged)" |
-| RCI-5 | German PDF artifact on tagged commits | [.github/workflows/ci.yml#L116](.github/workflows/ci.yml#L116) ✅ covered | "Upload german example PDF artifact (tagged)" |
-| RCI-6 | GitHub Release created for tagged commits after all stages succeeded | [.github/workflows/ci.yml#L148](.github/workflows/ci.yml#L148) | ✅ covered | "Create GitHub release with example PDFs" step in `release` job; annotated (RCI-6, RCI-7) |
-| RCI-7 | Release assets: example PDFs incl. PDF/A-3b + PDF/UA-1 variants | [.github/workflows/ci.yml#L164](.github/workflows/ci.yml#L164) | ✅ covered | Same release step attaches all four example PDFs (RCI-6, RCI-7) |
+| RCI-4 | English PDF artifact on tagged commits | [.github/workflows/ci.yml#L130](.github/workflows/ci.yml#L130) | ✅ covered | "Upload english example PDF artifact (tagged)" |
+| RCI-5 | German PDF artifact on tagged commits | [.github/workflows/ci.yml#L137](.github/workflows/ci.yml#L137) | ✅ covered | "Upload german example PDF artifact (tagged)" |
+| RCI-6 | GitHub Release created for tagged commits after all stages succeeded | [.github/workflows/ci.yml#L198](.github/workflows/ci.yml#L198) | ✅ covered | "Create GitHub release with example PDFs" step in `release` job; annotated (RCI-6, RCI-7, RCI-9, RCI-11) |
+| RCI-7 | Release assets: example PDFs incl. PDF/A-3b + PDF/UA-1 variants | [.github/workflows/ci.yml#L198](.github/workflows/ci.yml#L198) | ✅ covered | Same release step attaches all eight example PDFs (RCI-6, RCI-7, RCI-9, RCI-11) |
+| RCI-8 | Full-time freelancer PDF artifact on tagged commits | [.github/workflows/ci.yml#L144](.github/workflows/ci.yml#L144) | ✅ covered | "Upload full-time freelancer example PDF artifact (tagged)" |
+| RCI-9 | Release assets also include the full-time freelancer example PDFs (PDF 2.0 + PDF/A-3b/UA-1 variant) | [.github/workflows/ci.yml#L198](.github/workflows/ci.yml#L198) | ✅ covered | Same release step attaches full-time freelancer PDFs; annotated (RCI-9) |
+| RCI-10 | Part-time freelancer PDF artifact on tagged commits | [.github/workflows/ci.yml#L151](.github/workflows/ci.yml#L151) | ✅ covered | "Upload part-time freelancer example PDF artifact (tagged)" |
+| RCI-11 | Release assets also include the part-time freelancer example PDFs (PDF 2.0 + PDF/A-3b/UA-1 variant) | [.github/workflows/ci.yml#L198](.github/workflows/ci.yml#L198) | ✅ covered | Same release step attaches part-time freelancer PDFs; annotated (RCI-11) |
 
 ## Summary
 
 | Section | Total | ✅ covered | 🔎 verified | 🤝 process | ⚠️ gap |
 |---------|-------|-----------|------------|-----------|--------|
-| Structure (RS) | 3 | 0 | 0 | 3 | 0 |
+| Structure (RS) | 10 | 0 | 0 | 10 | 0 |
 | Data model (RD) | 8 | 6 | 0 | 0 | 2 |
-| Content (RC) | 5 | 5 | 0 | 0 | 0 |
+| Content (RC) | 7 | 7 | 0 | 0 | 0 |
 | Layout (RL) | 3 | 0 | 0 | 3 | 0 |
 | Features (RF) | 5 | 4 | 0 | 1 | 0 |
 | Internationalization (RI) | 4 | 4 | 0 | 0 | 0 |
-| Example (RE) | 4 | 0 | 4 | 0 | 0 |
-| Tooling (RT) | 7 | 6 | 0 | 1 | 0 |
-| CI (RCI) | 8 | 6 | 0 | 2 | 0 |
-| **Total** | **47** | **31** | **4** | **10** | **2** |
+| Example (RE) | 8 | 0 | 8 | 0 | 0 |
+| Tooling (RT) | 8 | 7 | 0 | 1 | 0 |
+| CI (RCI) | 12 | 10 | 0 | 2 | 0 |
+| **Total** | **65** | **38** | **8** | **17** | **2** |
 
 The remaining ⚠️ gaps (RD-3, RD-4) are **not** documentation-only: they demand
 actual compliance evidence (IDSA Rulebook / IDS Certification) that cannot be

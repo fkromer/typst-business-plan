@@ -23,8 +23,9 @@ artifacts that implement or verify them and maintains `TRACEABILITY.md`.
 
 - `lib.typ`, `typst.toml`
 - `template/main_en.typ`, `template/main_de.typ`
-- `template/business-plan-0.1.0.schema.json`
-- `template/data_en.json`, `template/data_de.json`
+- `template/business-plan-0.1.0.schema.json`,
+  `template/business-plan-0.2.0.schema.json`
+- `template/data_company_en.json`, `template/data_company_de.json`
 - `.github/workflows/*.yml`
 - `README.md` (documentation-level evidence only)
 

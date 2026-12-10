@@ -284,8 +284,10 @@ def check(pdf_path: Path, data_path: Path, headings, other_headings):
 def main():
     tables = parse_headings()
     pairs = [
-        ("template/main_en.pdf", "template/data_en.json", "en", "de"),
-        ("template/main_de.pdf", "template/data_de.json", "de", "en"),
+        ("template/company_en.pdf", "template/data_company_en.json", "en", "de"),
+        ("template/company_de.pdf", "template/data_company_de.json", "de", "en"),
+        ("template/freelancer_full-time.pdf", "template/data_freelancer_full-time.json", "de", "en"),
+        ("template/freelancer_part-time.pdf", "template/data_freelancer_part-time.json", "de", "en"),
     ]
     failures = 0
     for pdf, js, lang, other in pairs:

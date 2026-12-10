@@ -1,6 +1,6 @@
 ---
 name: typst-template-spec-pdf-export
-description: Generate the business-plan PDF exports from JSON example data with typst — the english example (template/main_en.typ → template/main_en.pdf) and the german example (template/main_de.typ → template/main_de.pdf) in both required profiles (PDF 2.0, and PDF/A-3b + PDF/UA-1), plus the generic recipe for compiling any own data file into a business plan PDF. Use when asked to generate/compile/build the german or english business plan PDF, regenerate the example PDFs (RE-2/RE-3), export a business plan from a data file, or after changing lib.typ, the schema, or example data.
+description: Generate the business-plan PDF exports from JSON example data with typst — the english example (template/main_en.typ → template/company_en.pdf) and the german example (template/main_de.typ → template/company_de.pdf) in both required profiles (PDF 2.0, and PDF/A-3b + PDF/UA-1), plus the generic recipe for compiling any own data file into a business plan PDF. Use when asked to generate/compile/build the german or english business plan PDF, regenerate the example PDFs (RE-2/RE-3), export a business plan from a data file, or after changing lib.typ, the schema, or example data.
 license: MIT
 metadata:
   spec-requirements: RE-2, RE-3, RF-1, RF-2, RF-3, RF-4
@@ -13,7 +13,7 @@ Invocation: `/skill:typst-template-spec-pdf-export [language]`.
 
 `SPEC.md` requires PDF export support in two mutually exclusive profiles:
 PDF 2.0 (RF-2) and PDF/A-3b + PDF/UA-1 (RF-3, RF-4, PDF 1.7 base). The
-tracked example artifacts `template/main_en.pdf` and `template/main_de.pdf`
+tracked example artifacts `template/company_en.pdf` and `template/company_de.pdf`
 are the PDF/A-3b + PDF/UA-1 exports (maintainer-committed, RE-2/RE-3).
 
 ## Workflow

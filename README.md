@@ -15,10 +15,14 @@ Compile the example documents:
 # PDF 2.0
 typst compile --root . --pdf-standard 2.0 template/main_en.typ
 typst compile --root . --pdf-standard 2.0 template/main_de.typ
+typst compile --root . --pdf-standard 2.0 template/freelancer_full-time.typ
+typst compile --root . --pdf-standard 2.0 template/freelancer_part-time.typ
 
 # PDF/A-3b + PDF/UA-1 (accessible, archivable export)
 typst compile --root . --pdf-standard a-3b,ua-1 template/main_en.typ
 typst compile --root . --pdf-standard a-3b,ua-1 template/main_de.typ
+typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_full-time.typ
+typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_part-time.typ
 ```
 
 > Note: PDF 2.0 is **not** compatible with PDF/A-3b / PDF/UA-1 (both require a
@@ -28,9 +32,11 @@ typst compile --root . --pdf-standard a-3b,ua-1 template/main_de.typ
 
 Every tagged commit (e.g. `v0.1.0`) automatically publishes a
 [GitHub Release](https://github.com/fkromer/typst-business-plan/releases)
-containing the compiled example PDFs as assets — both profiles for English and
-German: `main_en.pdf`, `main_de.pdf` (PDF 2.0) and `main_en_ua.pdf`,
-`main_de_ua.pdf` (PDF/A-3b + PDF/UA-1).
+containing the compiled example PDFs as assets — both profiles for English,
+German, the full-time freelancer and the part-time freelancer example:
+`company_en.pdf`, `company_de.pdf`, `freelancer_full-time.pdf`,
+`freelancer_part-time.pdf` (PDF 2.0) and the corresponding `*_ua.pdf` files
+(PDF/A-3b + PDF/UA-1).
 
 Alternatively, the PDFs are available as workflow artifacts on every CI run
 (see the
@@ -44,10 +50,18 @@ gh run download <run-id>   # e.g. from the URL of a workflow run
 ### Editing content
 
 Edit the example data file for your language
-([`template/data_en.json`](template/data_en.json) or
-[`template/data_de.json`](template/data_de.json)) to your needs.
+([`template/data_company_en.json`](template/data_company_en.json) or
+[`template/data_company_de.json`](template/data_company_de.json)) to your needs.
 Both files are validated against
 [`template/business-plan-0.1.0.schema.json`](template/business-plan-0.1.0.schema.json).
+For freelancer plans, two dedicated German examples aligned with the
+specific employment situation are available, both validated against the same
+schema: a full-time solo self-employed example
+([`template/data_freelancer_full-time.json`](template/data_freelancer_full-time.json),
+fachkundige Stellungnahme criteria of § 93 SGB III / Gründungszuschuss) and a
+part-time (nebenberuflich) self-employed example
+([`template/data_freelancer_part-time.json`](template/data_freelancer_part-time.json),
+existence secured by employed income, no Gründungszuschuss).
 Beyond opinionated structure and content... adjust as needed.
 
 Financial tables (Kapitalbedarfsplan, Finanzierungsplan, Ertragsvorschau,
@@ -72,7 +86,7 @@ fall back to German titles.
 #business-plan(data, plan-sections(data))
 ```
 
-(`data.json` is your own data file, e.g. a copy of `template/data_en.json`
+(`data.json` is your own data file, e.g. a copy of `template/data_company_en.json`
 adapted to your business.)
 
 `plan-sections(data)` renders the canonical merged section order;

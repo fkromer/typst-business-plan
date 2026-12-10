@@ -1,6 +1,6 @@
 ---
 name: typst-template-spec-pdf-export-validation
-description: Validate the generated example business-plan PDF exports (template/main_en.pdf, template/main_de.pdf) against their JSON data files (template/data_en.json, template/data_de.json) — checks all string content, all displayed and template-computed numbers (sums, saldo, balances, break-even, location-matrix totals) in locale-correct formatting, and locale-correct section headings. Use when asked to validate/verify PDF output against the example data, after regenerating the example PDFs (RE-2/RE-3), or before committing regenerated PDF artifacts.
+description: Validate the generated example business-plan PDF exports (template/company_en.pdf, template/company_de.pdf) against their JSON data files (template/data_company_en.json, template/data_company_de.json) — checks all string content, all displayed and template-computed numbers (sums, saldo, balances, break-even, location-matrix totals) in locale-correct formatting, and locale-correct section headings. Use when asked to validate/verify PDF output against the example data, after regenerating the example PDFs (RE-2/RE-3), or before committing regenerated PDF artifacts.
 license: MIT
 metadata:
   spec-requirements: RT-5, RE-2, RE-3
