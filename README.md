@@ -12,17 +12,17 @@ in [SPEC.md](SPEC.md), the single source of truth for this project.
 Compile the example documents:
 
 ```sh
-# PDF 2.0
-typst compile --root . --pdf-standard 2.0 template/main_en.typ
-typst compile --root . --pdf-standard 2.0 template/main_de.typ
-typst compile --root . --pdf-standard 2.0 template/freelancer_full-time.typ
-typst compile --root . --pdf-standard 2.0 template/freelancer_part-time.typ
+# PDF 2.0 (RE-2/RE-3: tracked artifacts company_en.pdf, company_de.pdf)
+typst compile --root . --pdf-standard 2.0 template/main_en.typ template/company_en.pdf
+typst compile --root . --pdf-standard 2.0 template/main_de.typ template/company_de.pdf
+typst compile --root . --pdf-standard 2.0 template/freelancer_full-time.typ template/freelancer_full-time.pdf
+typst compile --root . --pdf-standard 2.0 template/freelancer_part-time.typ template/freelancer_part-time.pdf
 
 # PDF/A-3b + PDF/UA-1 (accessible, archivable export)
-typst compile --root . --pdf-standard a-3b,ua-1 template/main_en.typ
-typst compile --root . --pdf-standard a-3b,ua-1 template/main_de.typ
-typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_full-time.typ
-typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_part-time.typ
+typst compile --root . --pdf-standard a-3b,ua-1 template/main_en.typ template/company_en_ua.pdf
+typst compile --root . --pdf-standard a-3b,ua-1 template/main_de.typ template/company_de_ua.pdf
+typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_full-time.typ template/freelancer_full-time_ua.pdf
+typst compile --root . --pdf-standard a-3b,ua-1 template/freelancer_part-time.typ template/freelancer_part-time_ua.pdf
 ```
 
 > Note: PDF 2.0 is **not** compatible with PDF/A-3b / PDF/UA-1 (both require a

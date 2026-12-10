@@ -75,6 +75,7 @@ relevant implementation. Line numbers may shift as code evolves.
 | RF-2 | PDF version 2.0 | [.github/workflows/ci.yml#L86](.github/workflows/ci.yml#L86), [.github/workflows/ci.yml#L105](.github/workflows/ci.yml#L105) | ✅ covered | "Compile (PDF 2.0)" + `%PDF-2.0` header check |
 | RF-3 | PDF/UA support | [.github/workflows/ci.yml#L96](.github/workflows/ci.yml#L96) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
 | RF-4 | PDF/A support | [.github/workflows/ci.yml#L96](.github/workflows/ci.yml#L96) | ✅ covered | "Compile (PDF/A-3b + PDF/UA-1)" step |
+| RF-5 | Comply with typst/packages packaging conventions (typst.toml manifest) | [typst.toml#L1](typst.toml#L1) | ✅ covered | `typst.toml` manifest annotated (RF-5); required fields `name`, `version`, `entrypoint`, `authors`, `license`, `description`, `compiler` present |
 
 ## Internationalization (RI)
 
@@ -107,7 +108,7 @@ relevant implementation. Line numbers may shift as code evolves.
 | RT-2 | typstyle for formatting | [.github/workflows/ci.yml#L14](.github/workflows/ci.yml#L14) | ✅ covered | `typstyle-action@v1.0.1` annotated (RT-2, RCI-3) |
 | RT-3 | jsonschema-cli for data validation | [.github/workflows/ci.yml#L38](.github/workflows/ci.yml#L38) | ✅ covered | Install step annotated (RT-3, RT-7) |
 | RT-4 | Spec consistency validated using an LLM | — | 🤝 process | Manual agent step |
-| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L162](.github/workflows/ci.yml#L162) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/` |
+| RT-5 | pdftotext data-mapping verification | [.github/workflows/ci.yml#L162](.github/workflows/ci.yml#L162), [prek.toml#L14](prek.toml#L14) | ✅ covered | `validate-pdf` job; `.agents/skills/typst-template-spec-pdf-export-validation/`; local prek hook `validate-pdf-exports` (pre-commit guard) |
 | RT-6 | Traceability matrix `TRACEABILITY.md`; annotations or classification per requirement; dangling IDs are errors; agent skill for automation | [TRACEABILITY.md](TRACEABILITY.md), [.agents/skills/typst-template-spec-traceability/SKILL.md](.agents/skills/typst-template-spec-traceability/SKILL.md), [scripts/traceability_check.py](.agents/skills/typst-template-spec-traceability/scripts/traceability_check.py) | ✅ covered | Implemented by the `typst-template-spec-traceability` skill and its checker script; this matrix is the RT-6 artifact |
 | RT-7 | Rust-based CLI tools in CI installed from pinned prebuilt release binaries (no `cargo install` in CI) | [.github/workflows/ci.yml#L37](.github/workflows/ci.yml#L37) | ✅ covered | CI comment and install step annotated (RT-3, RT-7); pinned tag `cli-v0.65.0` |
 
@@ -136,12 +137,12 @@ relevant implementation. Line numbers may shift as code evolves.
 | Data model (RD) | 8 | 6 | 0 | 0 | 2 |
 | Content (RC) | 7 | 7 | 0 | 0 | 0 |
 | Layout (RL) | 3 | 0 | 0 | 3 | 0 |
-| Features (RF) | 5 | 4 | 0 | 1 | 0 |
+| Features (RF) | 6 | 5 | 0 | 1 | 0 |
 | Internationalization (RI) | 4 | 4 | 0 | 0 | 0 |
 | Example (RE) | 8 | 0 | 8 | 0 | 0 |
 | Tooling (RT) | 8 | 7 | 0 | 1 | 0 |
 | CI (RCI) | 12 | 10 | 0 | 2 | 0 |
-| **Total** | **65** | **38** | **8** | **17** | **2** |
+| **Total** | **66** | **39** | **8** | **17** | **2** |
 
 The remaining ⚠️ gaps (RD-3, RD-4) are **not** documentation-only: they demand
 actual compliance evidence (IDSA Rulebook / IDS Certification) that cannot be

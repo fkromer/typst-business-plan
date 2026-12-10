@@ -1,0 +1,26 @@
+# Configuration file for `prek`, a git hook framework written in Rust.
+# See https://prek.j178.dev for more information.
+#:schema https://www.schemastore.org/prek.json
+
+[[repos]]
+repo = "builtin"
+hooks = [
+    { id = "trailing-whitespace" },
+    { id = "end-of-file-fixer" },
+    { id = "check-added-large-files" },
+]
+
+# RT-2: typstyle is the mandated formatter (SPEC.md RT-2, CI: RCI-3).
+[[repos]]
+repo = "local"
+hooks = [
+    { id = "typstyle-check", name = "typstyle format check (RT-2)", entry = "typstyle --check", language = "system", files = '\.typ$' },
+]
+
+# RT-5: validate example PDF exports against their JSON data files.
+# Must stay the last hook (runs after all preceding hooks succeeded).
+[[repos]]
+repo = "local"
+hooks = [
+    { id = "validate-pdf-exports", name = "Validate example PDF exports vs JSON data (RT-5)", entry = ".agents/skills/typst-template-spec-pdf-export-validation/scripts/validate_pdf.py", language = "system", pass_filenames = false, files = "^(template/[^/]+\\.(json|pdf)$|lib\\.typ$)" },
+]

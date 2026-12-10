@@ -158,6 +158,13 @@ usually helps in improving the quality of generated results.
 - RF-4: The template MUST support
   [PDF/A](https://typst.app/docs/reference/pdf/#pdf-a).
   This requirement extends RF-1.
+- RF-5: The template MUST be structured as a Typst package that complies with
+  the packaging conventions of
+  [typst/packages](https://github.com/typst/packages). In particular, the
+  package root MUST contain a valid `typst.toml` manifest with the fields
+  required by the package repository (`name`, `version`, `entrypoint`,
+  `authors`, `license`, `description` and `compiler`) and MUST be installable
+  and usable as a package, e.g. via `@preview` namespace conventions.
 
 ### Internationalization (i18n)
 

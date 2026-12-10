@@ -1,6 +1,7 @@
 [package]
+# SPEC.md RF-5: typst/packages packaging conventions
 name = "business-plan"
-version = "0.1.0"
+version = "0.2.0"
 # Typst compiler compatibility (SPEC.md RT-0).
 compiler = "0.15.1"
 entrypoint = "lib.typ"

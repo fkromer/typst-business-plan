@@ -37,7 +37,6 @@ For requirement management the project does not use external tools (like e.g.
 [doorstop](https://github.com/doorstop-dev/doorstop),
 [stricdoc](https://github.com/strictdoc-project/strictdoc)) by intention.
 Instead the project uses an agentic-assisted, human-in-the-loop methodology.
-Refer to the tooling section in the 
 
 ## Design
 
@@ -81,6 +80,53 @@ Contributions beyond the generic
 mechanisms (agent specifics like e.g.
 [Pi Prompt Templates](https://docs.pi.dev/latest/prompt-templates))
 will be rejected.
+
+## Pre-commit hooks (prek)
+
+This project uses [prek](https://github.com/j178/prek) (a fast, Rust-based
+`pre-commit` reimplementation) for pre-commit hooks. The hook configuration
+lives in [prek.toml](prek.toml).
+
+After cloning the repository, activate the hooks once:
+
+```sh
+prek install
+```
+
+Should output:
+
+```sh
+Installed Git hook at `.git/hooks/pre-commit`
+```
+
+Run all hooks manually (also useful before committing):
+
+```sh
+prek run
+```
+
+## Changelog generation (git-cliff)
+
+The changelog is generated with
+[git-cliff](https://github.com/orhun/git-cliff) based on
+[Conventional Commits](https://www.conventionalcommits.org/). The
+configuration lives in [cliff.toml](cliff.toml).
+
+Regenerate the full changelog:
+
+```sh
+git-cliff -o CHANGELOG.md
+```
+
+Extract the changes between two tags or preview the next release section:
+
+```sh
+git-cliff v0.1.0..v0.2.0
+git-cliff --unreleased --tag v0.3.0 --prepend CHANGELOG.md
+```
+
+Write commit messages according to Conventional Commits
+(`feat:`, `fix:`, `ci:`, ...) so that they are grouped correctly.
 
 ## Examples
 
